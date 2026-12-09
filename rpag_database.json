@@ -7,7 +7,7 @@
     "2023": {
       "meta": {
         "stand": "09.12.2026",
-        "generatedAt": "2026-12-10T00:15:00+01:00",
+        "generatedAt": "2026-12-10T01:00:00+01:00",
         "mandant": "REALPORT AG i.L., StNr. 30/114/75311",
         "wirtschaftsjahr": "01.01.2023 – 31.12.2023",
         "warnung": "Zwei Positionen sind fachlich noch OFFEN (Rückfrage an Wagemann + Partner, s. GK01-ANM / GW-ANM): ob der Idego-Vermögensvorteil (EUR 47.739,74) steuerpflichtiger Ertrag oder verdeckte Einlage ist, und ob § 3a EStG (Sanierungserträge) zwingend anzuwenden ist (GK05). Die unten hinterlegten Werte gehen jeweils vom dokumentierten Basisfall aus. KLARSTELLUNG (09.12.2026, nach externer Prüfung): diese zwei offenen Punkte sind NICHT identisch mit der separaten, bereits entschiedenen Forderungsverzicht-/Einlagekonto-Frage bei EK02/EK03 (589.394,44 EUR, s. dortige Anmerkung 'GELÖST') — EK02/EK03 betreffen einen anderen Sachverhalt und bleiben durch diese Warnung unberührt.",
@@ -105,8 +105,8 @@
             {
               "id": "KS01",
               "label": "Gesamtbetrag der Einkünfte / zu versteuerndes Einkommen 2023",
-              "value": "-191165.92",
-              "display": "– 191.165,92 EUR",
+              "value": "-191166.84",
+              "display": "– 191.166,84 EUR",
               "keywords": [
                 "gesamtbetrag der einkünfte",
                 "zu versteuerndes einkommen"
@@ -114,7 +114,7 @@
               "zeile": "70",
               "zeileQuelle": "Anlage ZVE 2022, Zeile 70 ('Zu versteuerndes Einkommen') — siehe auch ZVE_53_70_71",
               "confidence": "idego_corrected",
-              "note": "Idego-korrigiert (vorher: – 238.905,66 EUR). Übernahme aus Anlage GK, Zeile 300 → Anlage ZVE."
+              "note": "Idego-korrigiert (vorher: – 238.905,66 EUR). Übernahme aus Anlage GK, Zeile 300 → Anlage ZVE. ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig –191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet statt an die centgenaue interne GuV-Summe — s. ausführliche Begründung bei ZVE_38."
             },
             {
               "id": "KS02",
@@ -493,7 +493,7 @@
               "confidence": "verified",
               "composite": true,
               "internalOnly": true,
-              "note": "Nur zur internen Rechenprobe (muss GK06 betragsmäßig entsprechen). ENTSCHIEDEN (09.12.2026): ZVE_38 wurde auf denselben centgenauen Wert vereinheitlicht (zuvor amtlich gerundete –340.557,00, s. dortige Anmerkung) — die 0,92-EUR-Differenz zur amtlichen gerundeten Summe OT01_SERVICES+OT01_BROKER besteht zwar weiterhin rein rechnerisch, ist aber jetzt bewusst und durchgängig so gewählt (keine offene Inkonsistenz mehr innerhalb dieser Extension)."
+              "note": "Nur zur internen Rechenprobe gegen GK06 (Neutralisierung EAV-Verlustübernahme, Anlage GK, basiert auf der Buchhaltung des Organträgers selbst, Kto 7390) — die beiden MÜSSEN betragsmäßig übereinstimmen, unabhängig von der ZVE_38-Rundungsfrage, da sie innerhalb der Anlage GK dieselbe GuV-basierte Überleitungslogik abbilden. ENTSCHIEDEN 10.12.2026 (finale Fassung, nach kurzzeitiger Zwischenentscheidung v6.8.1): ZVE_38 (Anlage ZVE, Organeinkommen lt. Grundlagenbescheiden) bleibt bewusst bei der amtlich gerundeten Summe –340.557,00 EUR, während OT01/GK06 (Anlage GK, GuV-basierte Überleitungsrechnung) bewusst bei der centgenauen Summe –340.556,08 EUR bleiben — die 0,92-EUR-Differenz zwischen diesen beiden Werten ist damit kein Fehler, sondern Ausdruck zweier unterschiedlicher, je für sich korrekter Berechnungsgrundlagen (Bescheid-Bindungswirkung nach § 182 Abs. 1 AO bei ZVE_38 vs. GuV-Überleitung bei OT01/GK06)."
             }
           ]
         },
@@ -520,8 +520,8 @@
             {
               "id": "VL02",
               "label": "Zuführung 2023 (negativer Gesamtbetrag der Einkünfte)",
-              "value": "191165.92",
-              "display": "+ 191.165,92 EUR",
+              "value": "191166.84",
+              "display": "+ 191.166,84 EUR",
               "keywords": [
                 "zuführung",
                 "zugang verlustvortrag",
@@ -530,13 +530,13 @@
               "zeile": "19",
               "zeileQuelle": "Anlage Verluste 2022, Zeile 19 ('Dazu: Berücksichtigungsfähiger Verlust des laufenden Veranlagungszeitraums ... Betrag laut Zeile 53 der Anlage ZVE')",
               "confidence": "idego_corrected",
-              "note": "Idego-korrigiert (vorher +238.905,66 EUR). Entspricht Zeile 53 der Anlage ZVE (siehe ZVE_53_70_71)."
+              "note": "Idego-korrigiert (vorher +238.905,66 EUR). Entspricht Zeile 53 der Anlage ZVE (siehe ZVE_53_70_71). ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig 191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet — s. ZVE_38."
             },
             {
               "id": "VL03",
               "label": "Verbleibender Verlustvortrag zum Schluss des Veranlagungszeitraums (31.12.2023, festzustellen)",
-              "value": "11008363.43",
-              "display": "11.008.363,43 EUR",
+              "value": "11008364.35",
+              "display": "11.008.364,35 EUR",
               "keywords": [
                 "verlustvortrag zum 31.12.2023",
                 "festzustellender verlustvortrag",
@@ -545,7 +545,7 @@
               "zeile": "28",
               "zeileQuelle": "Anlage Verluste 2022, Zeile 28 ('Endbestand')",
               "confidence": "idego_corrected",
-              "note": "Idego-korrigiert (vorher 11.056.103,17 EUR). Rechenprobe: 10.817.197,51 + 191.165,92 = 11.008.363,43 ✓."
+              "note": "Idego-korrigiert (vorher 11.056.103,17 EUR). Rechenprobe: 10.817.197,51 + 191.166,84 = 11.008.364,35 ✓. ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig 11.008.363,43 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet — s. ZVE_38."
             },
             {
               "id": "VL04",
@@ -677,8 +677,8 @@
             {
               "id": "ZVE_38",
               "label": "Korrigierte zuzurechnende Einkommen der Organgesellschaften (Summe Zeile 25 aller Anlagen OT)",
-              "value": "-340556.08",
-              "display": "– 340.556,08 EUR",
+              "value": "-340557.00",
+              "display": "– 340.557,00 EUR",
               "keywords": [
                 "korrigierte zuzurechnende einkommen der organgesellschaften",
                 "summe der beträge aus zeile 25"
@@ -686,13 +686,13 @@
               "zeile": "38",
               "zeileQuelle": "Anlage ZVE 2022, Zeile 38",
               "confidence": "idego_corrected",
-              "note": "ENTSCHIEDEN (09.12.2026, zuvor –340.557,00): Externer Prüfbericht (Befund A1) deckte auf, dass dieses Feld bislang die amtlich GERUNDETE Summe der beiden §14-Abs.5-KStG-Feststellungsbescheide verwendete (OT01_SERVICES –271.177,00 + OT01_BROKER –69.380,00 = –340.557,00), während die davon abhängige Kette (ZVE_53_70_71/KS01, VL02/VL03, s. dort) bereits durchgängig auf der CENTGENAUEN GuV-Summe der beiden Organgesellschaften (–271.176,61 + –69.379,47 = –340.556,08) aufbaute — eine 0,92-EUR-Inkonsistenz INNERHALB dieser Extension. Auf ausdrücklichen Wunsch (Chat 09.12.2026) jetzt zugunsten der centgenauen Werte vereinheitlicht, damit die gesamte Kette (dieses Feld, ZVE_53_70_71/KS01, VL02, VL03) konsistent denselben centgenauen Betrag verwendet; OT01_SERVICES/OT01_BROKER selbst bleiben unverändert bei den amtlich gerundeten Bescheidbeträgen (dort unmittelbar aus dem jeweiligen Grundlagenbescheid einzutragen, keine Rundungsfrage). Diese Wahl (centgenaue statt amtlich gerundete Kette ab Zeile 38) berührt die Bindungswirkung der Grundlagenbescheide nach § 182 Abs. 1 AO und ist eine fachlich-rechtliche Weichenstellung — Umsetzung erfolgt wie gewünscht, FINALE Bestätigung durch Wagemann + Partner vor Abgabe bleibt gleichwohl ausstehend und sollte eingeholt werden."
+              "note": "ENTSCHIEDEN (10.12.2026, endgültig — kurzzeitige Zwischenentscheidung v6.8.1 zurückgenommen): Externer Prüfbericht (Befund A1) deckte auf, dass dieses Feld die amtlich GERUNDETE Summe der beiden §14-Abs.5-KStG-Feststellungsbescheide verwendete (OT01_SERVICES –271.177,00 + OT01_BROKER –69.380,00 = –340.557,00), während die davon abhängige Kette (ZVE_53_70_71/KS01, VL02/VL03, s. dort) auf der CENTGENAUEN GuV-Summe der beiden Organgesellschaften (–271.176,61 + –69.379,47 = –340.556,08) aufbaute — eine 0,92-EUR-Inkonsistenz. In v6.8.1 zunächst zugunsten der centgenauen Werte vereinheitlicht, dann auf ausdrücklichen Wunsch (Chat 10.12.2026) REVIDIERT: die Kette wird stattdessen an die amtlich gerundeten Grundlagenbescheide ausgerichtet (Begründung: Bindungswirkung nach § 182 Abs. 1 AO sowie Konsistenz mit dem 2022er-Präzedenzfall, in dem ebenfalls die amtlich gerundeten Bescheidbeträge fortgeführt wurden). ZVE_38 bleibt damit bei –340.557,00 EUR; ZVE_53_70_71/KS01, VL02 und VL03 wurden entsprechend auf die aus diesem gerundeten Wert abgeleiteten Beträge umgestellt (s. dort). OT01_SERVICES/OT01_BROKER selbst waren von dieser Frage nie betroffen (amtlich gerundete Bescheidbeträge, direkt einzutragen). FINALE Bestätigung durch Wagemann + Partner vor Abgabe bleibt weiterhin empfohlen, auch wenn diese Richtung durch den 2022er-Präzedenzfall gut gestützt ist."
             },
             {
               "id": "ZVE_53_70_71",
               "label": "Gesamtbetrag der Einkünfte / Zu versteuerndes Einkommen",
-              "value": "-191165.92",
-              "display": "– 191.165,92 EUR",
+              "value": "-191166.84",
+              "display": "– 191.166,84 EUR",
               "keywords": [
                 "gesamtbetrag der einkünfte",
                 "zu versteuerndes einkommen",
@@ -702,7 +702,7 @@
               "zeile": "53",
               "zeileQuelle": "Anlage ZVE 2022, Zeile 53 ('Gesamtbetrag der Einkünfte') und Zeile 70 ('Zu versteuerndes Einkommen') — beide mit identischem Betrag, da keine weiteren Abzüge/Sondertarife. Bestätigt gegen das amtliche Übertragungsprotokoll 2022 (Transferticket, Eingang 01.10.2026): 'zvE Anlage ZVE Zeile 53/70' = –3.593.502 EUR (Vorjahreswert, exakt). Zeile 71 derselben Anlage ist NICHT Teil dieses Feldes — s. KS02 (Körperschaftsteuer-Berechnung, eigene Quelle).",
               "confidence": "idego_corrected",
-              "note": "Sollte identisch mit KS01 sein. Rechenprobe: 149.390,16 + (–340.556,08) = –191.165,92 ✓ — seit der ZVE_38-Entscheidung (09.12.2026, s. dort: centgenaue statt amtlich gerundete Kette) stimmt die Rechenprobe jetzt ohne Differenz; die zuvor hier vermerkte 0,92-EUR-Abweichung ist dadurch erledigt. KSt bleibt in jedem Fall 0,00 EUR. ACHTUNG (Systemaudit 09.12.2026): Dieses Feld (Zeile 53) und KS01 (Zeile 70, Hauptvordruck-Abschnitt) tragen denselben Betrag für zwei unterschiedliche, aber hier zufällig wertgleiche amtliche Zeilen derselben Anlage ZVE — bei fehlgeschlagener Zeilennummer-Erkennung entscheidet die Code-Reihenfolge, welches Feld gewinnt; da beide denselben Betrag zeigen, ist das Anzeigerisiko gering (höchstens eine falsche Zeilen-Zitierung), aber bei Gelegenheit mit Live-Screenshot zu klären, ob KS01 als eigenständiges Feld überhaupt noch benötigt wird."
+              "note": "Sollte identisch mit KS01 sein. Rechenprobe: 149.390,16 + (–340.557,00) = –191.166,84 ✓ — ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig –191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet statt an die centgenaue interne GuV-Summe — ausführliche Begründung bei ZVE_38. KSt bleibt in jedem Fall 0,00 EUR. ACHTUNG (Systemaudit 09.12.2026): Dieses Feld (Zeile 53) und KS01 (Zeile 70, Hauptvordruck-Abschnitt) tragen denselben Betrag für zwei unterschiedliche, aber hier zufällig wertgleiche amtliche Zeilen derselben Anlage ZVE — bei fehlgeschlagener Zeilennummer-Erkennung entscheidet die Code-Reihenfolge, welches Feld gewinnt; da beide denselben Betrag zeigen, ist das Anzeigerisiko gering (höchstens eine falsche Zeilen-Zitierung), aber bei Gelegenheit mit Live-Screenshot zu klären, ob KS01 als eigenständiges Feld überhaupt noch benötigt wird."
             }
           ]
         }
@@ -1004,6 +1004,18 @@
       "neu": "-340556.08 (centgenaue GuV-Summe der beiden Organgesellschaften, identisch mit dem bereits zuvor centgenauen internen Kontrollwert OT01 und mit der bereits centgenauen nachgelagerten Kette ZVE_53_70_71/KS01/VL02/VL03)",
       "beschreibung": "Nutzerentscheidung (Chat 09.12.2026, AskUserQuestion) zu Befund A1 (r23): statt auf die amtlich gerundeten Bescheid-Werte umzustellen, wurde ZVE_38 auf die centgenauen Werte vereinheitlicht, damit die gesamte Kette (ZVE_38 -> ZVE_53_70_71/KS01 -> VL02 -> VL03) konsistent denselben centgenauen Betrag verwendet. OT01_SERVICES/OT01_BROKER selbst (die tatsaechlichen Anlage-OT-Eingabefelder) bleiben unveraendert bei den amtlichen, gerundeten Bescheidbetraegen. Rechenprobe nach der Aenderung: 149.390,16 + (-340.556,08) = -191.165,92, identisch mit ZVE_53_70_71/KS01/VL02. HINWEIS: Diese Wahl beruehrt die Bindungswirkung der Grundlagenbescheide nach § 182 Abs. 1 AO und ist fachlich-rechtlich noch nicht final von Wagemann + Partner bestaetigt - Umsetzung erfolgte auf ausdruecklichen Wunsch, finale Pruefung vor Abgabe bleibt empfohlen.",
       "quelle": "chat (Nutzerentscheidung zu Befund A1 des externen Pruefberichts v6.5.0)"
+    },
+    {
+      "id": "r28",
+      "datum": "2026-12-10T01:00:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.8.2",
+      "titel": "A1 REVIDIERT: Kette doch an die amtlich gerundeten Grundlagenbescheide ausgerichtet (r27 zurueckgenommen)",
+      "feld_id": "ZVE_38 / ZVE_53_70_71 / KS01 / VL02 / VL03",
+      "alt": "v6.8.1 (r27): ZVE_38=-340556.08 (centgenau), ZVE_53_70_71/KS01=-191165.92, VL02=191165.92, VL03=11008363.43",
+      "neu": "ZVE_38=-340557.00 (amtlich gerundet), ZVE_53_70_71/KS01=-191166.84, VL02=191166.84, VL03=11008364.35",
+      "beschreibung": "Nutzer-Entscheidung widerrufen und umgekehrt (Chat 10.12.2026): Begruendung des Nutzers - Bindungswirkung der Grundlagenbescheide nach § 182 Abs. 1 AO und Konsistenz mit dem 2022er-Praezedenzfall (dort wurden ebenfalls die amtlich gerundeten Bescheidbetraege fortgefuehrt) sprechen fuer die gerundete statt die centgenaue Kette. OT01 (interner Kontrollwert, Anlage GK) und GK06 (Neutralisierung EAV-Verlustuebernahme) bleiben bewusst bei der centgenauen Summe -340.556,08, da sie eine andere, GuV-basierte Ueberleitungsrechnung innerhalb der Anlage GK abbilden - die 0,92-EUR-Differenz zwischen ZVE_38 (Anlage ZVE) und OT01/GK06 (Anlage GK) ist damit kein Fehler, sondern Ausdruck zweier unterschiedlicher, je fuer sich korrekter Berechnungsgrundlagen. OT01_SERVICES/OT01_BROKER (die tatsaechlichen Anlage-OT-Eingabefelder) waren von dieser Frage durchgehend nicht betroffen.",
+      "quelle": "chat (Nutzer-Revision der A1-Entscheidung, mit Begruendung Bindungswirkung + 2022er-Praezedenzfall)"
     }
   ]
 }
