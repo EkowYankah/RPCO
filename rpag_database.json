@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "mandant": "REALPORT AG i.L., StNr. 30/114/75311",
+  "stand": "09.12.2026",
+  "aktuellesWirtschaftsjahr": "2023",
+  "jahre": {
+    "2023": {
+      "meta": {
+        "stand": "09.12.2026",
+        "mandant": "REALPORT AG i.L., StNr. 30/114/75311",
+        "wirtschaftsjahr": "01.01.2023 – 31.12.2023",
+        "warnung": "Zwei Positionen sind fachlich noch OFFEN (Rückfrage an Wagemann + Partner, s. GK01-ANM / GW-ANM): ob der Idego-Vermögensvorteil (EUR 47.739,74) steuerpflichtiger Ertrag oder verdeckte Einlage ist, und ob § 3a EStG (Sanierungserträge) zwingend anzuwenden ist (GK05). Die unten hinterlegten Werte gehen jeweils vom dokumentierten Basisfall aus.",
+        "zeilenHinweis": "Die Zeilennummern (Feld 'zeile') sind amtlich aus den tatsächlich übermittelten 2022-Protokollen (KSt/GewSt/USt, Transferticket-bestätigt, Eingang 01.10.2026) übernommen. Gleiche Anlage-Typen (Anlage GK, OT, Verluste, ZVE, KSt 1 F, Zinsschranke) werden auch 2023 verwendet; die Zeilennummern bleiben zwischen den Jahren in der Regel stabil, waren für das 2023-Formular selbst aber nicht gesondert zu verifizieren."
+      },
+      "sections": [
+        {
+          "id": "hauptvordruck",
+          "title": "Hauptvordruck (KSt 1)",
+          "fields": [
+            {
+              "id": "ST01",
+              "label": "Steuernummer / Gesellschaft",
+              "value": "30/114/75311",
+              "display": "30/114/75311 — REALPORT AG, Berlin (HRB 200620)",
+              "keywords": [
+                "steuernummer",
+                "identifikationsnummer"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "note": "Finanzamt für Körperschaften IV, Organträgerin, Gesellschaft in Abwicklung (i.L.)"
+            },
+            {
+              "id": "HV_Z13",
+              "label": "Ergänzende Angaben zur Steuererklärung (Fortführungsprämisse-Hinweis)",
+              "value": "",
+              "display": "Text: „Jahresabschluss unter Abkehr von der Fortführungsprämisse (Zerschlagungswerte, § 252 Abs. 1 Nr. 2 HGB)“",
+              "keywords": [
+                "ergänzende angaben zur steuererklärung",
+                "fortführungsprämisse",
+                "zerschlagungswerte"
+              ],
+              "zeile": "13",
+              "zeileQuelle": "Hauptvordruck KSt 1 2022, Zeile 13 (identischer Text 2022 bestätigt)",
+              "confidence": "verified",
+              "composite": true,
+              "note": "Bereits in dieser Session bestätigt: Für 2023 weiterhin zutreffend/anzugeben (bilanzielle Bewertungsentscheidung, unabhängig vom formal-rechtlichen Auflösungsstatus)."
+            },
+            {
+              "id": "HV_Z15",
+              "label": "Körperschaft aufgelöst / in Abwicklung (Liquidation)",
+              "value": "",
+              "display": "Ja — Besteuerungszeitraum nach § 11 KStG; Datum der Auflösung lt. 2022-Protokoll: 01.01.2025",
+              "keywords": [
+                "aufgelöst",
+                "abwicklung",
+                "liquidation",
+                "datum der auflösung",
+                "11 kstg"
+              ],
+              "zeile": "15",
+              "zeileQuelle": "Hauptvordruck KSt 1 2022, Zeile 15",
+              "confidence": "unverified",
+              "note": "2022 so eingetragen. Für 2023 formal prüfen, ob unverändert 'Ja' mit demselben Auflösungsdatum einzutragen ist — nicht automatisch übernehmen."
+            },
+            {
+              "id": "ST02",
+              "label": "Wirtschaftsjahr (Anlage GK, Zeile 2) — ggf. zusätzlich Hauptvordruck Zeile 14 'Erstes Wirtschaftsjahr'",
+              "value": "01.01.2023|31.12.2023",
+              "display": "01.01.2023 – 31.12.2023",
+              "keywords": [
+                "wirtschaftsjahr vom",
+                "wirtschaftsjahr bis",
+                "veranlagungszeitraum",
+                "erstes wirtschaftsjahr"
+              ],
+              "zeile": "2",
+              "zeileQuelle": "Anlage GK 2022, Zeile 2 ('Wirtschaftsjahr vom/bis'); Hauptvordruck 2022, Zeile 14 trägt denselben Zeitraum unter 'Erstes Wirtschaftsjahr vom/bis'",
+              "confidence": "verified",
+              "composite": true,
+              "note": "Normales volles Kalenderjahr — KEIN Rumpfwirtschaftsjahr. Nur EIN Wirtschaftsjahr in Anlage GK anlegen, nicht zwei. Falls hier noch 01.01.2022–31.12.2022 steht: das ist der von ELSTER übernommene Vorjahres-Altstand und muss auf 2023 geändert werden."
+            },
+            {
+              "id": "KS01",
+              "label": "Gesamtbetrag der Einkünfte / zu versteuerndes Einkommen 2023",
+              "value": "-191165.92",
+              "display": "– 191.165,92 EUR",
+              "keywords": [
+                "gesamtbetrag der einkünfte",
+                "zu versteuerndes einkommen"
+              ],
+              "zeile": "70",
+              "zeileQuelle": "Anlage ZVE 2022, Zeile 70 ('Zu versteuerndes Einkommen') — siehe auch ZVE_53_70_71",
+              "confidence": "idego_corrected",
+              "note": "Idego-korrigiert (vorher: – 238.905,66 EUR). Übernahme aus Anlage GK, Zeile 300 → Anlage ZVE."
+            },
+            {
+              "id": "KS02",
+              "label": "Körperschaftsteuer / Solidaritätszuschlag",
+              "value": "0.00|0.00",
+              "display": "0,00 EUR / 0,00 EUR",
+              "keywords": [
+                "körperschaftsteuer",
+                "festzusetzende körperschaftsteuer",
+                "solidaritätszuschlag"
+              ],
+              "zeile": "71",
+              "zeileQuelle": "Anlage ZVE 2022, Zeile 71 ('Körperschaftsteuer (15 % des Betrages laut Vorspalte)')",
+              "confidence": "verified",
+              "composite": true,
+              "note": "Unverändert 0,00 EUR, da zvE weiterhin deutlich negativ."
+            }
+          ]
+        },
+        {
+          "id": "anlage_gk",
+          "title": "Anlagen GK (1. Wirtschaftsjahr 2023)",
+          "fields": [
+            {
+              "id": "GK01",
+              "label": "Jahresfehlbetrag/-überschuss Handelsbilanz 2023",
+              "value": "-703168.52",
+              "display": "– 703.168,52 EUR",
+              "keywords": [
+                "jahresfehlbetrag",
+                "jahresüberschuss handelsbilanz"
+              ],
+              "zeile": null,
+              "confidence": "idego_corrected",
+              "note": "Interne Ausgangsgröße (fließt in Zeile 11 mit GK02 zusammen ein, nicht separat einzutragen).",
+              "internalOnly": true
+            },
+            {
+              "id": "GK03_ZEILE11",
+              "label": "Jahresüberschuss/-fehlbetrag laut Handels- oder Steuerbilanz (nach Überleitungsrechnung)",
+              "value": "-790283",
+              "display": "– 790.283 EUR (präzise: –790.283,49)",
+              "keywords": [
+                "jahresüberschuss",
+                "jahresfehlbetrag laut handels",
+                "jahresfehlbetrag laut steuerbilanz",
+                "nach berücksichtigung der überleitungsrechnung",
+                "5b absatz 1 satz 2"
+              ],
+              "zeile": "11",
+              "zeileQuelle": "Anlage GK 2022, Zeile 11 — wörtlich: 'Jahresüberschuss/-fehlbetrag laut Handels- oder Steuerbilanz (bei Handelsbilanz: nach Berücksichtigung der Überleitungsrechnung nach § 5b Absatz 1 Satz 2 EStG beziehungsweise § 60 Absatz 2 EStDV...)'",
+              "confidence": "idego_corrected",
+              "note": "= GK01 (–703.168,52) + GK02 (–87.114,97 StB-Anpassung Kto 4916). Vorsicht: ELSTER zeigt hier evtl. noch den alten 2022-Wert (–3.770.238) als Vorlage an — das ist ein Carryover-Fehler, nicht der korrekte 2023-Wert."
+            },
+            {
+              "id": "GK_4_3",
+              "label": "Bei Gewinnermittlung nach § 4 Abs. 3 EStG",
+              "value": "",
+              "display": "leer lassen",
+              "keywords": [
+                "gewinnermittlung nach",
+                "4 absatz 3",
+                "anlage eür"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "shouldBeEmpty": true,
+              "note": "Nicht einschlägig — RPAG bilanziert (Betriebsvermögensvergleich). Erschien 2022 im Protokoll nicht (da leer) — Zeilennummer daher nicht aus dem Protokoll ableitbar."
+            },
+            {
+              "id": "GK_WECHSEL",
+              "label": "Hinzurechnungen/Abrechnungen bei Wechsel der Gewinnermittlungsart",
+              "value": "",
+              "display": "leer lassen",
+              "keywords": [
+                "wechsel der gewinnermittlungsart",
+                "übergangsgewinn",
+                "übergangsverlust"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "shouldBeEmpty": true,
+              "note": "Nicht einschlägig. Erschien 2022 im Protokoll nicht (da leer)."
+            },
+            {
+              "id": "GK_PERSG",
+              "label": "Korrekturen bei Beteiligungen an Personengesellschaften (Einzelangaben)",
+              "value": "",
+              "display": "keine Einträge (so lassen)",
+              "keywords": [
+                "beteiligungen an personengesellschaften",
+                "mitunternehmerschaft",
+                "im betrag laut zeile 11 enthaltener gewinn"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "shouldBeEmpty": true,
+              "note": "Bewusste 'defensive Variante' zur Realport Engineering Unit LLP (Indien): Ergebnisanteil (Kto 7004) bleibt unausgesondert im normalen Jahresergebnis, keine Herausrechnung, keine DBA-Freistellung beantragt. Für 2022 amtlich bestätigt (Protokoll enthält hierzu keine Einzelangabe) — für 2023 ohne bekannte Änderung dieser Policy übernommen. Beachte: Die separate GewSt-Hinzurechnung nach § 8 Nr. 8 GewStG (Verlustanteil) ist davon unabhängig und betrifft nicht dieses KSt-Feld."
+            },
+            {
+              "id": "GK04",
+              "label": "Forderungsverzichte mit Besserungsschein — Werthaltigkeit 0, voller steuerpflichtiger Ertrag",
+              "value": "589394.44",
+              "display": "+ 589.394,44 EUR",
+              "keywords": [
+                "forderungsverzicht",
+                "besserungsschein",
+                "werthaltigkeit"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "note": "Entschieden per Vorstandsvermerk v8, Abschnitt 3. Steuerliches Einlagekonto bleibt unverändert (8.945.204,00 EUR). Neuer Sachverhalt 2023 ohne 2022-Vorjahresentsprechung — Zeilennummer nicht aus dem 2022-Protokoll ableitbar, manuell in Anlage GK (Bereich 'Außerbilanzielle Korrekturen') zu verorten."
+            },
+            {
+              "id": "GK05",
+              "label": "§ 3a EStG (Sanierungserträge) — nicht geltend gemacht",
+              "value": "0.00",
+              "display": "0,00 EUR",
+              "keywords": [
+                "sanierungsertrag",
+                "3a estg",
+                "sanierungsgewinn"
+              ],
+              "zeile": null,
+              "confidence": "open_question",
+              "note": "OFFEN: Zwangsanwendungsfrage durch W+P noch zu würdigen (§ 3a Abs. 3 EStG kann bei Verlustverbrauch nachteilig sein). Vor Übernahme mit Wagemann + Partner abstimmen. Kein 2022-Vorjahreswert (dort nicht einschlägig)."
+            },
+            {
+              "id": "GK_Z201_CHECK",
+              "label": "Korrektur des Einkommens nach § 8b KStG (Summe aus TWA-Korrekturen u.ä.)",
+              "value": "",
+              "display": "GAP — vermutlich 0,00 EUR für 2023, aber LIVE-ELSTER zeigte hier noch 160.502 EUR (2022er-Altwert)",
+              "keywords": [
+                "korrektur des einkommens um nach",
+                "8b kstg",
+                "summe der beträge laut zeilen 160"
+              ],
+              "zeile": "201",
+              "zeileQuelle": "Anlage GK 2022, Zeile 201 (2022: 160.502 EUR — Teilwertabschreibungen auf Anteile/Forderung ggü. Realport Broker GmbH, §8b Abs.3 KStG)",
+              "confidence": "open_question",
+              "note": "STALE-VERDACHT (09.12.2026): In der live ausgefüllten ELSTER-Maske wurde rechnerisch nachgewiesen, dass hier noch der 2022er-Wert von 160.502 EUR steht (per Rückrechnung aus der Zwischensumme vor der Zinsschranke, Zeile 295a). Für 2023 ist in diesem Projekt KEINE neue Teilwertabschreibung o.ä. nach § 8b KStG dokumentiert — die 2022er-TWA (Forderung/Anteile Realport Broker GmbH) war ein einmaliger 2022er-Sachverhalt. Bitte prüfen, ob dieses Feld für 2023 tatsächlich auf 0,00 EUR zu setzen ist (oder ob es einen eigenständigen 2023er-Sachverhalt gibt, der versehentlich mit dem alten Betrag verwechselt wird)."
+            },
+            {
+              "id": "GK06",
+              "label": "Neutralisierung Aufwendungen aus Verlustübernahme EAV (Kto 7390)",
+              "value": "340556.08",
+              "display": "+ 340.556,08 EUR",
+              "keywords": [
+                "verlustübernahme",
+                "ergebnisabführungsvertrag",
+                "eav",
+                "aufwendungen aus verlustübernahme"
+              ],
+              "zeile": "271",
+              "zeileQuelle": "Anlage GK 2022, Zeile 271 — wörtlich: 'Dazu: Aufwendungen des Organträgers aus der Verlustübernahme von Organgesellschaft(en)'",
+              "confidence": "verified",
+              "note": "R 14.6 KStR — Einkommensermittlung des Organträgers ohne Ergebnisabführung/-übernahme. 2022 amtlich bestätigt (555.144 EUR dort)."
+            },
+            {
+              "id": "GK_Z87",
+              "label": "Ausländische Personensteuern und ausländische Steuern vom Einkommen (§ 10 Nr. 2 KStG)",
+              "value": "0.00",
+              "display": "0,00 EUR (voraussichtlich nicht einschlägig für 2023)",
+              "keywords": [
+                "ausländische personensteuern",
+                "ausländische steuern vom einkommen",
+                "10 nummer 2 kstg"
+              ],
+              "zeile": "87",
+              "zeileQuelle": "Anlage GK 2022, Zeile 87 (2022: 819 EUR, LLP-bezogen)",
+              "confidence": "unverified",
+              "note": "2022 waren hier 819 EUR eingetragen (im Zusammenhang mit der indischen LLP). Für 2023 nicht geprüft, ob eine entsprechende ausländische Steuer angefallen ist — bitte Buchhaltung 2023 (z.B. Kto-Bereich ausländische Steuern) vor Übernahme prüfen, nicht blind 0,00 annehmen."
+            },
+            {
+              "id": "GK_Z89",
+              "label": "Hälftige Aufsichtsrats-/Verwaltungsratsvergütungen (§ 10 Nr. 4 KStG)",
+              "value": "9000.00",
+              "display": "+ 9.000,00 EUR",
+              "keywords": [
+                "aufsichtsratsvergütung",
+                "verwaltungsratsvergütung",
+                "10 nummer 4 kstg",
+                "überwachung der geschäftsführung"
+              ],
+              "zeile": "89",
+              "zeileQuelle": "Anlage GK 2022, Zeile 89 — identischer Betrag 2022 (9.000 EUR)",
+              "confidence": "verified",
+              "note": "Aufsichtsratsvergütungen 2023 unverändert zu 2022 angenommen (Zachriat/von Knigge/Winter) — bitte gegen die tatsächlichen 2023-Vergütungsbeschlüsse gegenprüfen, falls diese abweichen."
+            },
+            {
+              "id": "GK_Z90",
+              "label": "Sonstige nichtabziehbare Aufwendungen (Bewirtung § 4 Abs. 5, u.a.)",
+              "value": "723.13",
+              "display": "+ 723,13 EUR",
+              "keywords": [
+                "sonstige nichtabziehbare aufwendungen",
+                "bewirtungskosten",
+                "4 absatz 5",
+                "4c",
+                "4d",
+                "160 absatz 1"
+              ],
+              "zeile": "90",
+              "zeileQuelle": "Anlage GK 2022, Zeile 90",
+              "confidence": "verified",
+              "note": "Zusammensetzung 2023: Bewirtung 557,07 + § 4 Abs. 5 EStG-Aufwendungen 166,06 = 723,13 EUR."
+            },
+            {
+              "id": "GK_Z92",
+              "label": "Zuwendungen (Spenden und Mitgliedsbeiträge)",
+              "value": "",
+              "display": "GAP — für 2023 nicht geprüft, ob ein Spendenbetrag vorliegt",
+              "keywords": [
+                "zuwendungen",
+                "spenden",
+                "mitgliedsbeiträge",
+                "steuerbegünstigte zwecke"
+              ],
+              "zeile": "92",
+              "zeileQuelle": "Anlage GK 2022, Zeile 92 (2022: 3.021 EUR, Kto 6393)",
+              "confidence": "open_question",
+              "note": "2022 lag hier ein Betrag von 3.020,70 EUR (gerundet 3.021) vor. Für 2023 wurde in diesem Projekt noch nicht geprüft, ob ein entsprechender Spendenbetrag existiert (z.B. Kto 6393). Bitte vor Abgabe klären — nicht automatisch als 0,00 ansetzen, falls 2023 ebenfalls gespendet wurde. Zugleich zu beachten: fehlt im 2022-KSt-Protokoll die zugehörige Anlage Z (Zuwendungsvortrag) — ggf. auch für 2023 im Blick behalten."
+            },
+            {
+              "id": "GK_Z295A",
+              "label": "Zwischensumme (vor Zinsschranke)",
+              "value": "",
+              "display": "rein rechnerisch, kein Eingabefeld — Kontrollwert",
+              "keywords": [],
+              "zeile": "295a",
+              "zeileQuelle": "Anlage GK, Zeile 295a — von ELSTER automatisch berechnete Zwischensumme direkt vor dem Zinsschranke-Block",
+              "confidence": "unverified",
+              "internalOnly": true,
+              "note": "Diagnose 09.12.2026: Sollte rechnerisch = Zeile 11 + 87 + 89 + 90 (+92) + 201 + 271 sein. In der live beobachteten ELSTER-Maske stand hier –279.502, was sich exakt erklären lässt, wenn Zeile 201 (GK_Z201_CHECK) noch den alten 2022-Wert 160.502 enthält UND Zeile 11/89/90/271 bereits 2023-korrekt sind, GK04 (Forderungsverzicht, +589.394,44) aber noch in KEINEM der bisherigen Felder berücksichtigt ist. Vor dem Zinsschranke-Block unbedingt zurückgehen und beide Punkte prüfen — sonst wird mit falscher Vorsumme weitergerechnet."
+            },
+            {
+              "id": "GK_Z296",
+              "label": "Zinsaufwendungen des laufenden Wirtschaftsjahres (Organträger, § 4h Abs. 3 S. 2+4 EStG) — Übertrag aus Anlage Zinsschranke Zeile 11",
+              "value": "10312.28",
+              "display": "10.312,28 EUR (konkret berechnet, s. Kontenaufstellung in der Quellenangabe)",
+              "keywords": [
+                "zinsaufwendungen im sinne des § 4h absatz 3 satz 2 und 4 estg des laufenden wirtschaftsjahres",
+                "betrag laut zeile 11 der anlage zinsschranke"
+              ],
+              "zeile": "296",
+              "zeileQuelle": "Anlage GK 2022, Zeile 296 (2022: 4.459 EUR)",
+              "confidence": "verified",
+              "note": "Der aktuell in ELSTER stehende Wert 4.459 ist der 2022-Altwert (stale carryover). Konkret berechnet aus den Jahreskonten 2023 des Organträgers RPAG (Mandantenauswertung.pdf, Kanzlei-Rechnungswesen, Jahreskonto Steuerrecht), ohne die Organgesellschaften: Kto 7310 (Zinsaufwendungen f. kfr. Verbindlichkeiten, inkl. 3%-Darlehen Realport Management GmbH) = 481,85 EUR; Kto 7316 (Zinsen für Gesellschafterdarlehen, KapG: 3% Y Equity Partners GmbH 2.555,38 + 7% Wandeldarlehen Agentur 103 GmbH 7.000,00) = 9.555,38 EUR; Kto 7317 (Zinsen an Gesellschafter/Beteiligte >25%, KapG: 3% Darlehen Liquidationsvereinbarung Schoeller Corp.) = 275,05 EUR. Summe 481,85 + 9.555,38 + 275,05 = 10.312,28 EUR — exakte Übereinstimmung mit dem bereits in KANZLEI_RPAG_2023_GewSt_Formularwerte_v2.csv (Feld GW02) hinterlegten Zinsbetrag, damit doppelt abgesichert (unabhängige Kontennachweis-Quelle bestätigt den GewSt-Wert exakt)."
+            },
+            {
+              "id": "GK_Z297",
+              "label": "Zinsaufwendungen des laufenden Wirtschaftsjahres der Organgesellschaft(en) — Übertrag aus Anlage Zinsschranke Zeile 12",
+              "value": "1358.00",
+              "display": "1.358,00 EUR",
+              "keywords": [
+                "zinsaufwendungen im sinne des § 4h absatz 3 satz 2 und 4 estg des laufenden wirtschaftsjahres der organgesellschaft",
+                "betrag laut zeile 12 der anlage zinsschranke"
+              ],
+              "zeile": "297",
+              "zeileQuelle": "Anlage GK 2022, Zeile 297 (2022: 0 EUR)",
+              "confidence": "verified",
+              "note": "AMTLICH für 2023: Realport Services GmbH weist in ihrem § 14 Abs. 5 KStG-Feststellungsbescheid vom 30.07.2026 Zinsaufwendungen i.S.d. § 4h Abs. 3 EStG von 1.358 EUR aus; Realport Broker GmbH weist dort 0 EUR Zinsaufwand aus (stattdessen 1.200 EUR Zinserträge, die hier NICHT einzutragen sind — Erträge laufen über eine andere Zeile/Anlage). Summe: 1.358 EUR. Nicht mit dem fälschlich hier auftauchenden Wert –271.177,00 verwechseln (das war ein Erkennungsfehler der Extension v2, in v3 behoben)."
+            },
+            {
+              "id": "GK_Z298",
+              "label": "Nach § 4h EStG i.V.m. § 8 Abs. 1, § 8a KStG als Betriebsausgaben abziehbare Zinsaufwendungen — Übertrag aus Anlage Zinsschranke Zeile 24",
+              "value": "11670.28",
+              "display": "11.670,28 EUR (= Zeile 296 [10.312,28] + Zeile 297 [1.358,00], volle Abziehbarkeit)",
+              "keywords": [
+                "als betriebsausgaben abziehbare zinsaufwendungen",
+                "betrag laut zeile 24 der anlage zinsschranke"
+              ],
+              "zeile": "298",
+              "zeileQuelle": "Anlage GK 2022, Zeile 298 (2022: 4.459 EUR, = Zeile 296, da Zeile 297 dort 0 war)",
+              "confidence": "verified",
+              "composite": true,
+              "note": "Der aktuell stehende Wert 4.459 ist der 2022er-Altwert. 2023: Zeile 298 = Zeile 296 (10.312,28, s. GK_Z296) + Zeile 297 (1.358,00, s. GK_Z297) = 11.670,28 EUR, da der Gesamtbetrag (RPAG + Organgesellschaften) weit unter der 3-Mio.-EUR-Freigrenze des § 4h EStG bleibt und damit keine Zinsschranken-Beschränkung greift — volle Abziehbarkeit."
+            },
+            {
+              "id": "GK10",
+              "label": "Einkünfte aus Gewerbebetrieb 2023 (eigenes Einkommen Organträger, vor OT-Zurechnung)",
+              "value": "149390.16",
+              "display": "+ 149.390,16 EUR",
+              "keywords": [
+                "einkünfte aus gewerbebetrieb",
+                "eigenes einkommen",
+                "einkommen des organträgers",
+                "übertrag nach zeile 2"
+              ],
+              "zeile": "300",
+              "zeileQuelle": "Anlage GK 2022, Zeile 300 — wörtlich: 'Einkünfte aus Gewerbebetrieb (Übertrag nach Zeile 2, 3 oder 4 der Anlage ZVE)'",
+              "confidence": "idego_corrected",
+              "note": "Idego-korrigiert (vorher: +101.650,42 EUR, Delta +47.739,74). Summe aus Zeile 11 (GK03_ZEILE11) + GK04 + GK05 + GK06 + Zeile 87 (GK_Z87) + Zeile 89 (GK_Z89) + Zeile 90 (GK_Z90) [+ Zeile 92, falls einschlägig]. Rechenprobe: –790.283,49 + 589.394,44 + 0 + 340.556,08 + 0 + 9.000,00 + 723,13 = 149.390,16 ✓."
+            }
+          ]
+        },
+        {
+          "id": "anlage_ot",
+          "title": "Anlagen OT (zwei separate Anlagen — je Organgesellschaft eine)",
+          "fields": [
+            {
+              "id": "OT01_SERVICES",
+              "label": "1. Anlage OT — Realport Services GmbH: zuzurechnendes Einkommen",
+              "value": "-271177.00",
+              "display": "– 271.177,00 EUR (präzise: –271.176,61)",
+              "keywords": [
+                "zuzurechnendes einkommen der organgesellschaft",
+                "realport services gmbh"
+              ],
+              "zeile": "13",
+              "zeileQuelle": "Anlage OT 2022 (1. — Services), Zeile 13 ('Dem Organträger zuzurechnendes Einkommen der Organgesellschaft') und Zeile 25 ('Korrigiertes...', identischer Wert)",
+              "confidence": "verified",
+              "note": "AMTLICH per Bescheid vom 30.07.2026 (Eingang 31.07.2026) über die gesonderte und einheitliche Feststellung nach § 14 Abs. 5 KStG bestätigt (zuvor nur als Analogieschluss zum 2022er-Bescheid vom 05.07.2024 angenommen — jetzt durch den echten 2023er-Bescheid ersetzt). Deckt sich exakt mit der GuV der Realport Services GmbH 2023 (Erträge aus Verlustübernahme: 271.176,61 EUR). StNr. 30/114/75338. Eigene Anlage OT, getrennt von Broker einzutragen (2022 ebenso: zwei separate 'Anlage OT'-Blöcke)."
+            },
+            {
+              "id": "OT01_BROKER",
+              "label": "2. Anlage OT — Realport Broker GmbH: zuzurechnendes Einkommen",
+              "value": "-69380.00",
+              "display": "– 69.380,00 EUR (präzise: –69.379,47)",
+              "keywords": [
+                "zuzurechnendes einkommen der organgesellschaft",
+                "realport broker gmbh"
+              ],
+              "zeile": "13",
+              "zeileQuelle": "Anlage OT 2022 (2. — Broker), Zeile 13 und Zeile 25 (identischer Wert)",
+              "confidence": "verified",
+              "note": "AMTLICH per Bescheid vom 30.07.2026 (Eingang 31.07.2026) über die gesonderte und einheitliche Feststellung nach § 14 Abs. 5 KStG bestätigt. Deckt sich exakt mit der GuV der Realport Broker GmbH 2023 (Erträge aus Verlustübernahme: 69.379,47 EUR). StNr. 30/114/75346. Eigene Anlage OT, getrennt von Services einzutragen."
+            },
+            {
+              "id": "OT01",
+              "label": "Summe Organgesellschaften-Zurechnung (interner Kontrollwert, kein Eingabefeld)",
+              "value": "-340556.08",
+              "display": "– 340.556,08 EUR (Kontrollwert; amtliche Summe Services+Broker: –340.557,00)",
+              "keywords": [],
+              "zeile": null,
+              "confidence": "verified",
+              "composite": true,
+              "internalOnly": true,
+              "note": "Nur zur internen Rechenprobe (muss GK06 betragsmäßig entsprechen). Amtliche Summe OT01_SERVICES+OT01_BROKER = –340.557,00; Differenz 0,92 EUR zur hier hinterlegten internen Berechnung ist bekannt und unschädlich (bereits dokumentiert)."
+            }
+          ]
+        },
+        {
+          "id": "anlage_verluste",
+          "title": "Anlage Verluste",
+          "fields": [
+            {
+              "id": "VL01",
+              "label": "Verbleibender Verlustvortrag zum Schluss des vorangegangenen Veranlagungszeitraums (31.12.2022)",
+              "value": "10817197.51",
+              "display": "10.817.197,51 EUR",
+              "keywords": [
+                "verbleibender verlustvortrag",
+                "verlustvortrag zum 31.12.2022",
+                "10d abs. 4",
+                "zum schluss des vorangegangenen veranlagungszeitraums"
+              ],
+              "zeile": "11",
+              "zeileQuelle": "Anlage Verluste 2022, Zeile 11 ('Anfangsbestand') — der 2022-Endbestand (Zeile 28 = 10.817.197) ist zugleich der 2023-Anfangsbestand (Zeile 11)",
+              "confidence": "verified",
+              "note": "Unabhängig bestätigt durch das amtliche KSt-2022-Übertragungsprotokoll (Zeile 28 = 10.817.197), Grundlagenwirkung § 10d Abs. 4 S. 4 EStG."
+            },
+            {
+              "id": "VL02",
+              "label": "Zuführung 2023 (negativer Gesamtbetrag der Einkünfte)",
+              "value": "191165.92",
+              "display": "+ 191.165,92 EUR",
+              "keywords": [
+                "zuführung",
+                "zugang verlustvortrag",
+                "berücksichtigungsfähiger verlust des laufenden veranlagungszeitraums"
+              ],
+              "zeile": "19",
+              "zeileQuelle": "Anlage Verluste 2022, Zeile 19 ('Dazu: Berücksichtigungsfähiger Verlust des laufenden Veranlagungszeitraums ... Betrag laut Zeile 53 der Anlage ZVE')",
+              "confidence": "idego_corrected",
+              "note": "Idego-korrigiert (vorher +238.905,66 EUR). Entspricht Zeile 53 der Anlage ZVE (siehe ZVE_53_70_71)."
+            },
+            {
+              "id": "VL03",
+              "label": "Verbleibender Verlustvortrag zum Schluss des Veranlagungszeitraums (31.12.2023, festzustellen)",
+              "value": "11008363.43",
+              "display": "11.008.363,43 EUR",
+              "keywords": [
+                "verlustvortrag zum 31.12.2023",
+                "festzustellender verlustvortrag",
+                "endbestand"
+              ],
+              "zeile": "28",
+              "zeileQuelle": "Anlage Verluste 2022, Zeile 28 ('Endbestand')",
+              "confidence": "idego_corrected",
+              "note": "Idego-korrigiert (vorher 11.056.103,17 EUR). Rechenprobe: 10.817.197,51 + 191.165,92 = 11.008.363,43 ✓."
+            },
+            {
+              "id": "VL04",
+              "label": "§ 8c KStG — schädlicher Beteiligungserwerb",
+              "value": "",
+              "display": "keine Angabe / \"nein\"",
+              "keywords": [
+                "8c kstg",
+                "schädlicher beteiligungserwerb",
+                "anteilsübertragung"
+              ],
+              "zeile": null,
+              "confidence": "verified",
+              "shouldBeEmpty": true,
+              "note": "Keine Anteilsübertragungen/-wandlungen 2023. Die Verschmelzung der Organgesellschaften AUF die AG (Eintragung 16.12.2024) betrifft Anteile AN der AG nicht. Erschien 2022 im Protokoll nicht (da leer)."
+            }
+          ]
+        },
+        {
+          "id": "anlage_kst1f",
+          "title": "Anlagen KSt 1 F (Einlagekonto § 27/28 KStG)",
+          "fields": [
+            {
+              "id": "EK01",
+              "label": "Steuerliches Einlagekonto — Bestand zum Schluss des vorangegangenen Wirtschaftsjahres (31.12.2022)",
+              "value": "8945204.00",
+              "display": "8.945.204,00 EUR",
+              "keywords": [
+                "einlagekonto zum 31.12.2022",
+                "bestand des steuerlichen einlagekontos",
+                "bestand nach § 27 absatz 2"
+              ],
+              "zeile": "42",
+              "zeileQuelle": "Anlage KSt 1 F 2022, Zeile 42 ('Bestand nach § 27 Absatz 2 Satz 1 KStG zum Schluss des vorangegangenen Wirtschaftsjahres'); Sonderausweis-Pendant Zeile 43 (dort: 0)",
+              "confidence": "verified",
+              "note": "Feststellungsbescheid vom 08.05.2026. 2022-Endbestand (Zeile 152 = 8.945.204 / Sonderausweis 0) ist zugleich 2023-Anfangsbestand (Zeile 42/43)."
+            },
+            {
+              "id": "EK02",
+              "label": "Zugang 2023",
+              "value": "0.00",
+              "display": "0,00 EUR",
+              "keywords": [
+                "zugang",
+                "einlagen des wirtschaftsjahres"
+              ],
+              "zeile": null,
+              "zeileQuelle": "Zwischen Zeile 42/43 (Anfangsbestand) und Zeile 152 (Endbestand) liegende Zugangs-/Abgangszeilen — 2022 nicht im Protokoll sichtbar, da dort 0 (leere Zeilen werden im Protokoll nicht gedruckt)",
+              "confidence": "open_question",
+              "note": "Basisfall: 0,00 EUR (Werthaltigkeit der Forderungsverzichte = 0, Idego-Ertrag GuV-wirksam in GK01/GK10 statt Einlage). FALLS W+P den Idego-Vorteil als verdeckte Einlage einordnet, wären hier stattdessen +47.739,74 EUR anzusetzen UND GK01/GK10/KS01/VL02-03 entsprechend zu vermindern — unbedingt vor Übernahme klären."
+            },
+            {
+              "id": "EK03",
+              "label": "Bestand zum 31.12.2023 / Sonderausweis",
+              "value": "8945204.00|0.00",
+              "display": "8.945.204,00 EUR / Sonderausweis 0,00 EUR",
+              "keywords": [
+                "bestand des steuerlichen einlagekontos zum 31.12",
+                "sonderausweis",
+                "endbestände zum schluss des wirtschaftsjahres"
+              ],
+              "zeile": "152",
+              "zeileQuelle": "Anlage KSt 1 F 2022, Zeile 152 ('Endbestände zum Schluss des Wirtschaftsjahres')",
+              "confidence": "open_question",
+              "composite": true,
+              "note": "Siehe EK02 — abhängig von derselben offenen W+P-Frage."
+            }
+          ]
+        },
+        {
+          "id": "anlage_wa",
+          "title": "Anlage WA (Wandeldarlehen)",
+          "fields": [
+            {
+              "id": "WA_INFO",
+              "label": "Wandeldarlehensverträge 2023",
+              "value": "",
+              "display": "manuell prüfen — keine verifizierten ELSTER-Feldwerte hinterlegt",
+              "keywords": [
+                "wandeldarlehen",
+                "wandelanleihe"
+              ],
+              "zeile": "16",
+              "zeileQuelle": "Anlage WA 2022, Zeile 15/16 ('Vertragliche Vereinbarungen...', Einzelaufstellung je Vertrag: Vertragsart/Datum/Vertragspartner/Höhe) sowie Zeile 19/20 (Pensionsrückstellungen, Aufsichtsratsvergütungen)",
+              "confidence": "unverified",
+              "note": "Bekannte Verträge 2023: Schoeller Corporation GmbH (23.11.2023), Y Equity Partners GmbH (24.11.2023), restliches Agentur-103-Darlehen (Kto 3514, unverändert passiviert lt. Vorstandsvermerk v8). 2022 wurden strukturell identische Wandeldarlehen bei denselben/ähnlichen Vertragspartnern unter Zeile 16 (je ein Einzelaufstellungsblock: Vertragsart, Datum, Vertragspartner, Höhe) eingetragen — die GRUNDSTRUKTUR ist damit bestätigt, die genauen 2023-Beträge/Daten wurden in diesem Projekt aber noch nicht zeilenscharf verifiziert — bitte NICHT automatisch übernehmen, nur als Gedächtnisstütze nutzen."
+            }
+          ]
+        },
+        {
+          "id": "anlage_zinsschranke",
+          "title": "Anlagen Zinsschranke",
+          "fields": [
+            {
+              "id": "ZS_INFO",
+              "label": "Zinsaufwand/-ertrag 2023",
+              "value": "",
+              "display": "manuell prüfen — voraussichtlich unter der 3-Mio.-EUR-Freigrenze",
+              "keywords": [
+                "zinsaufwendungen",
+                "zinsschranke",
+                "zinsertrag",
+                "4h abs"
+              ],
+              "zeile": "11",
+              "zeileQuelle": "Anlage Zinsschranke 2022, Zeile 11 ('Zinsaufwendungen...'), Zeile 14 (Zinserträge), Zeile 24 (insgesamt abziehbar); Übertrag nach Anlage GK Zeile 296-298",
+              "confidence": "unverified",
+              "note": "Zinsaufwand 2023 lt. GewSt-Hinzurechnungsberechnung rund 10.312,28 EUR brutto (weit unter der 3-Mio.-EUR-Freigrenze des § 4h EStG — 2022 lag der Zinsaufwand bei 4.459 EUR, ebenfalls voll abziehbar, strukturell identisch). Exakte Zeilenwerte für diese Anlage wurden in diesem Projekt für 2023 nicht gesondert verifiziert — manuell prüfen."
+            }
+          ]
+        },
+        {
+          "id": "anlage_zve",
+          "title": "Anlage ZVE",
+          "fields": [
+            {
+              "id": "ZVE_02_32",
+              "label": "Einkünfte aus Gewerbebetrieb (Übertrag Zeile 300 Anlage GK) / Summe der Einkünfte",
+              "value": "149390.16",
+              "display": "+ 149.390,16 EUR",
+              "keywords": [
+                "einkünfte aus gewerbebetrieb laut zeile 300",
+                "summe der einkünfte",
+                "laufender gewinn"
+              ],
+              "zeile": "2",
+              "zeileQuelle": "Anlage ZVE 2022, Zeile 2 ('Dazu/Davon ab: Einkünfte aus Gewerbebetrieb laut Zeile 300 der Anlage GK') und Zeile 32 ('Summe der Einkünfte', identischer Wert mangels weiterer Einkunftsarten)",
+              "confidence": "idego_corrected",
+              "note": "ACHTUNG — dies ist NICHT der Endwert: Hier steht das eigene Organträger-Einkommen VOR der OT-Zurechnung (= GK10). Der Endwert (– 191.165,92) erscheint erst in Zeile 53/70/71 (ZVE_53_70_71), nachdem Zeile 38 (ZVE_38) abgezogen wurde."
+            },
+            {
+              "id": "ZVE_38",
+              "label": "Korrigierte zuzurechnende Einkommen der Organgesellschaften (Summe Zeile 25 aller Anlagen OT)",
+              "value": "-340557.00",
+              "display": "– 340.557,00 EUR",
+              "keywords": [
+                "korrigierte zuzurechnende einkommen der organgesellschaften",
+                "summe der beträge aus zeile 25"
+              ],
+              "zeile": "38",
+              "zeileQuelle": "Anlage ZVE 2022, Zeile 38",
+              "confidence": "verified",
+              "note": "= OT01_SERVICES (–271.177,00) + OT01_BROKER (–69.380,00), beide jetzt durch die echten §14-Abs.5-KStG-Feststellungsbescheide vom 30.07.2026 amtlich bestätigt (nicht mehr nur Analogieschluss zu 2022). Die 0,92-EUR-Differenz zur internen GK06-Kontrollrechnung (–340.556,08) ist bekannt und unschädlich."
+            },
+            {
+              "id": "ZVE_53_70_71",
+              "label": "Gesamtbetrag der Einkünfte / Zu versteuerndes Einkommen / Regelsteuersatz-Aufteilung",
+              "value": "-191165.92",
+              "display": "– 191.165,92 EUR",
+              "keywords": [
+                "gesamtbetrag der einkünfte",
+                "zu versteuerndes einkommen",
+                "von dem zu versteuernden einkommen",
+                "regelsteuersatz"
+              ],
+              "zeile": "53",
+              "zeileQuelle": "Anlage ZVE 2022, Zeile 53 ('Gesamtbetrag der Einkünfte'), Zeile 70 ('Zu versteuerndes Einkommen') und Zeile 71 (Regelsteuersatz-Aufteilung) — alle drei mit identischem Betrag, da keine weiteren Abzüge/Sondertarife",
+              "confidence": "idego_corrected",
+              "note": "Sollte identisch mit KS01 sein. Rechenprobe: 149.390,16 + (–340.557,00) = –191.166,84 — kleine 0,92-EUR-Differenz zur hinterlegten Zielgröße (–191.165,92) aus der o.g. OT-Rundungsdifferenz; vor Übernahme ggf. mit der exakten amtlichen Rundung je Anlage OT abgleichen. KSt bleibt in jedem Fall 0,00 EUR."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "revisions": [
+    {
+      "id": "r1",
+      "datum": "2026-12-08T20:00:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v2",
+      "titel": "Amtliche Zeilennummern aus den 2022-Uebertragungsprotokollen ergaenzt",
+      "beschreibung": "Fast alle Felder um die amtliche ELSTER-Zeilennummer (Feld zeile/zeileQuelle) ergaenzt; GK07_09 in GK_Z87/GK_Z89/GK_Z90/GK_Z92 aufgeteilt (behob einen latenten Wertzuordnungsfehler); OT01 in OT01_SERVICES/OT01_BROKER/OT01 aufgeteilt; ZVE_INFO in ZVE_02_32/ZVE_38/ZVE_53_70_71 aufgeteilt.",
+      "quelle": "chat"
+    },
+    {
+      "id": "r2",
+      "datum": "2026-12-08T20:40:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v2",
+      "titel": "OT01_SERVICES/OT01_BROKER amtlich bestaetigt",
+      "beschreibung": "Die Analogieschluss-Werte (-271.177,00 / -69.380,00 EUR) wurden durch die tatsaechlichen GuE-Bescheide vom 30.07.2026 amtlich bestaetigt (vorher nur Analogieschluss zum 2022er-Bescheid).",
+      "quelle": "chat (Pruefung 14 hochgeladene Bescheide/Jahresabschluesse)"
+    },
+    {
+      "id": "r3",
+      "datum": "2026-12-09T10:00:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v3",
+      "titel": "Bugfix Felderkennung + Zinsschranke-Block ergaenzt (Zeilen 295a-298)",
+      "beschreibung": "Root-Cause-Fix: ein Feld mit bekannter, nicht passender Zeilennummer wurde bisher nicht ausgeschlossen (Fehlalarm auf Zeile 297). Neue Felder GK_Z201_CHECK (Zeile 201, als offene Frage markiert — Verdacht auf 2022-Altwert), GK_Z295A, GK_Z296, GK_Z297 (1.358,00 EUR amtlich), GK_Z298.",
+      "quelle": "chat"
+    },
+    {
+      "id": "r4",
+      "datum": "2026-12-09T11:20:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v3.1",
+      "titel": "Zeile 296 (RPAG-eigener Zinsaufwand) konkret berechnet",
+      "feld_id": "GK_Z296",
+      "alt": "offene Frage, grobe Schaetzung ca. 10.312,28 EUR (nicht abschliessend geprueft)",
+      "neu": "10.312,28 EUR (verified)",
+      "beschreibung": "Aus den Jahreskonten 2023 des Organtraegers (Mandantenauswertung.pdf) berechnet: Kto 7310 (481,85) + Kto 7316 (9.555,38) + Kto 7317 (275,05) = 10.312,28 EUR. Deckt sich exakt mit dem bereits in KANZLEI_RPAG_2023_GewSt_Formularwerte_v2.csv (GW02) hinterlegten Zinsbetrag. Zeile 298 entsprechend auf 11.670,28 EUR (= 296 + 297) aktualisiert.",
+      "quelle": "chat (Kontennachweis Mandantenauswertung.pdf)"
+    },
+    {
+      "id": "r5",
+      "datum": "2026-12-09T11:45:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v4 -> v5 (diese Datenbank)",
+      "titel": "Umstellung auf zentrale, von Claude gepflegte Datenbank",
+      "beschreibung": "Die Werte werden ab sofort in dieser EINEN, von Claude veroeffentlichten JSON-Datenbank gepflegt (statt nur in der lokalen data.js der Extension). Die Extension ruft sie automatisch ab; jede kuenftige Aenderung hier erscheint ohne Neuinstallation der Extension. Diese Revisionsliste (revisionssicher, nur Anhaengen, nie Loeschen) wird ab jetzt bei jeder inhaltlichen Aenderung fortgeschrieben.",
+      "quelle": "chat"
+    }
+  ]
+}
