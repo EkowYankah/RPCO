@@ -7,7 +7,7 @@
     "2023": {
       "meta": {
         "stand": "09.12.2026",
-        "generatedAt": "2026-12-10T11:30:00+01:00",
+        "generatedAt": "2026-12-10T22:15:00+01:00",
         "mandant": "REALPORT AG i.L., StNr. 30/114/75311",
         "wirtschaftsjahr": "01.01.2023 – 31.12.2023",
         "warnung": "Zwei Positionen sind fachlich noch OFFEN (Rückfrage an Wagemann + Partner, s. GK01-ANM / GW-ANM): ob der Idego-Vermögensvorteil (EUR 47.739,74) steuerpflichtiger Ertrag oder verdeckte Einlage ist, und ob § 3a EStG (Sanierungserträge) zwingend anzuwenden ist (GK05). Die unten hinterlegten Werte gehen jeweils vom dokumentierten Basisfall aus. KLARSTELLUNG (09.12.2026, nach externer Prüfung): diese zwei offenen Punkte sind NICHT identisch mit der separaten, bereits entschiedenen Forderungsverzicht-/Einlagekonto-Frage bei EK02/EK03 (589.394,44 EUR, s. dortige Anmerkung 'GELÖST') — EK02/EK03 betreffen einen anderen Sachverhalt und bleiben durch diese Warnung unberührt.",
@@ -184,23 +184,26 @@
               "zeileQuelle": "Anlage ZVE 2022, Zeile 70 ('Zu versteuerndes Einkommen') — siehe auch ZVE_53_70_71",
               "confidence": "idego_corrected",
               "matchTier": "MEDIUM_HIGH_TIE_SAME_VALUE",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "cited",
               "evidence": [
                 {
                   "doc": "§14 Abs.5 KStG-Feststellungsbescheide Realport Services GmbH + Realport Broker GmbH vom 30.07.2026",
                   "location": "Summe der amtlich festgesetzten Organeinkommen, abgeleitet über ZVE_38"
+                },
+                {
+                  "doc": "Wagemann + Partner, schriftliche Rückmeldung 10.12.2026",
+                  "location": "Bestätigt: wegen Bindungswirkung der Grundlagenbescheide (§ 182 Abs. 1 AO), wie bereits Veranlagung 2022, sind die amtlich gerundeten Bescheidwerte maßgeblich — Zeile 53/70 = -191.166,84 EUR"
                 }
               ],
-              "pendingProfessionalConfirmation": true,
               "blindFillSafe": false,
-              "note": "Idego-korrigiert (vorher: – 238.905,66 EUR). Übernahme aus Anlage GK, Zeile 300 → Anlage ZVE. ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig –191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet statt an die centgenaue interne GuV-Summe — s. ausführliche Begründung bei ZVE_38."
+              "note": "Idego-korrigiert (vorher: – 238.905,66 EUR). Übernahme aus Anlage GK, Zeile 300 → Anlage ZVE. ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig –191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet statt an die centgenaue interne GuV-Summe — s. ausführliche Begründung bei ZVE_38. BESTÄTIGT v6.9.7 (10.12.2026, Wagemann + Partner): 'Für die Zurechnung in Anlage ZVE, Zeile 38 sind wegen der Bindungswirkung der Grundlagenbescheide (§ 182 Abs. 1 AO) – wie bereits in der Veranlagung 2022 – die amtlich gerundeten Bescheidwerte maßgeblich.' pendingProfessionalConfirmation entfernt."
             },
             {
               "id": "KS02",
               "label": "Körperschaftsteuer / Solidaritätszuschlag (Zahllast lt. Veranlagung)",
-              "value": "0.00|0.00",
-              "display": "0,00 EUR / 0,00 EUR",
+              "value": "-191166.84|0.00",
+              "display": "Vorspalte (Betrag lt. Zeile 70): – 191.166,84 EUR / Steuer (15% davon): 0,00 EUR",
               "keywords": [
                 "festzusetzende körperschaftsteuer",
                 "15 % des betrages laut vorspalte",
@@ -215,7 +218,7 @@
               "evidence": [],
               "blindFillSafe": false,
               "composite": true,
-              "note": "Unverändert 0,00 EUR, da zvE weiterhin deutlich negativ. NICHT mit Anlage GK Zeile 81/82 ('Dazu: Körperschaftsteuer'/'Dazu: Solidaritätszuschlag', § 10 Nr. 2 KStG) verwechseln — das sind andere Felder, s. GK_Z81/GK_Z82."
+              "note": "KORRIGIERT v6.9.3 (10.12.2026, Manus-Live-Befund): die 'Vorspalte' (Betrag, von dem die 15% berechnet werden) wurde bislang fälschlich mit 0,00 EUR angesetzt — tatsächlich spiegelt sie live den Zeile-70-Betrag (ZVE_53_70_71/KS01). Manus fand dort live noch den alten 2022er-Wert (–3.593.502 EUR, derselbe Altwert wie an mehreren anderen Stellen dieser Maske) und korrigierte auf –191.166,84/–191.167 EUR. Der zweite Teilwert (15% davon = festzusetzende KSt) bleibt unverändert 0,00 EUR, da zvE weiterhin deutlich negativ ist. Composite-Feld, daher kein automatischer Soll/Ist-Abgleich durch die Extension — rein informativ. NICHT mit Anlage GK Zeile 81/82 ('Dazu: Körperschaftsteuer'/'Dazu: Solidaritätszuschlag', § 10 Nr. 2 KStG) verwechseln — das sind andere Felder, s. GK_Z81/GK_Z82."
             }
           ]
         },
@@ -264,11 +267,14 @@
                 {
                   "doc": "GK04-Grundlage: Vorstandsvermerk v8, Abschnitt 3 (Forderungsverzicht-Entscheidung)",
                   "location": "Rechenkette GK01+GK02+GK04"
+                },
+                {
+                  "doc": "Wagemann + Partner, schriftliche Rückmeldung 10.12.2026",
+                  "location": "Bestätigt: Forderungsverzicht mit Besserungsschein fließt zu Recht in Zeile 11 ein (BFH GrS 1/94, Teilwert 0,00 EUR, gesellschaftsrechtliche Veranlassung inkl. YEP-Anteil)"
                 }
               ],
-              "pendingProfessionalConfirmation": true,
-              "blindFillSafe": false,
-              "note": "KORRIGIERT 09.12.2026 (vorher –790.283,49, ohne GK04): Nach vollständiger Durchsicht aller Hinzurechnungs-/Kürzungszeilen der Anlage GK (Zeilen 12–102, Live-Screenshots 09.12.2026) gibt es KEINE eigene 'außerbilanzielle' Zeile, die zu GK04 (Forderungsverzicht Schoeller/YEP, Werthaltigkeit 0, kein vGA-Tatbestand, keine verdeckte Einlage i.S.d. § 8 Abs. 3 KStG) passt — Zeile 73/75 ist ausdrücklich für verdeckte GEWINNAUSSCHÜTTUNGEN (Leistung AG→Gesellschafter), unser Fall ist aber ein Forderungsverzicht DURCH den Gesellschafter zugunsten der AG, also strukturell das Gegenteil. Rechtliche Einordnung (BFH Großer Senat, Beschluss v. 09.06.1997 – GrS 1/94): Bei einem Gesellschafter-Forderungsverzicht ist nur der WERTHALTIGE Teil als steuerneutrale verdeckte Einlage zu behandeln; der nicht werthaltige Teil (hier: voll 589.394,44 EUR) führt zu laufendem, GuV-wirksamem steuerpflichtigem Ertrag IN DER STEUERBILANZ — unabhängig davon, dass HGB den vollen Nominalbetrag ohne diese Differenzierung direkt in die Kapitalrücklage bucht (§ 272 Abs. 2 Nr. 4 HGB). Es handelt sich damit um eine echte Handelsbilanz/Steuerbilanz-Divergenz, die wie GK02 (Kto 4916) über die ÜBERLEITUNGSRECHNUNG direkt in Zeile 11 einfließt — NICHT um eine spätere außerbilanzielle Hinzurechnung weiter unten im Formular. Rechenkette: GK01 (–703.168,52) + GK02 (–87.114,97, StB-Anpassung Kto 4916) + GK04 (+589.394,44) = –200.889,05. GK10 (Zeile 300) bleibt davon unverändert bei +149.390,16 (–200.889,05 + GK05 [0] + GK06 [+340.556,08] + GK_Z87 [0] + GK_Z89 [+9.000] + GK_Z90 [+723,13]). Diese Einordnung ist eine gut belegte, aber noch nicht mit Wagemann + Partner final abgestimmte Rechtsauffassung — vor Abgabe bitte bestätigen lassen. Zusätzlich: ELSTER zeigt hier evtl. noch den alten 2022-Wert (–3.770.238) als Vorlage an — das ist ein Carryover-Fehler, nicht der korrekte 2023-Wert."
+              "blindFillSafe": true,
+              "note": "KORRIGIERT 09.12.2026 (vorher –790.283,49, ohne GK04): Nach vollständiger Durchsicht aller Hinzurechnungs-/Kürzungszeilen der Anlage GK (Zeilen 12–102, Live-Screenshots 09.12.2026) gibt es KEINE eigene 'außerbilanzielle' Zeile, die zu GK04 (Forderungsverzicht Schoeller/YEP, Werthaltigkeit 0, kein vGA-Tatbestand, keine verdeckte Einlage i.S.d. § 8 Abs. 3 KStG) passt — Zeile 73/75 ist ausdrücklich für verdeckte GEWINNAUSSCHÜTTUNGEN (Leistung AG→Gesellschafter), unser Fall ist aber ein Forderungsverzicht DURCH den Gesellschafter zugunsten der AG, also strukturell das Gegenteil. Rechtliche Einordnung (BFH Großer Senat, Beschluss v. 09.06.1997 – GrS 1/94): Bei einem Gesellschafter-Forderungsverzicht ist nur der WERTHALTIGE Teil als steuerneutrale verdeckte Einlage zu behandeln; der nicht werthaltige Teil (hier: voll 589.394,44 EUR) führt zu laufendem, GuV-wirksamem steuerpflichtigem Ertrag IN DER STEUERBILANZ — unabhängig davon, dass HGB den vollen Nominalbetrag ohne diese Differenzierung direkt in die Kapitalrücklage bucht (§ 272 Abs. 2 Nr. 4 HGB). Es handelt sich damit um eine echte Handelsbilanz/Steuerbilanz-Divergenz, die wie GK02 (Kto 4916) über die ÜBERLEITUNGSRECHNUNG direkt in Zeile 11 einfließt — NICHT um eine spätere außerbilanzielle Hinzurechnung weiter unten im Formular. Rechenkette: GK01 (–703.168,52) + GK02 (–87.114,97, StB-Anpassung Kto 4916) + GK04 (+589.394,44) = –200.889,05. GK10 (Zeile 300) bleibt davon unverändert bei +149.390,16 (–200.889,05 + GK05 [0] + GK06 [+340.556,08] + GK_Z87 [0] + GK_Z89 [+9.000] + GK_Z90 [+723,13]). BESTÄTIGT v6.9.8 (10.12.2026, Wagemann + Partner, schriftlich): 'Ja – unter den gegebenen Buchungs- und Bewertungsprämissen fließt der Forderungsverzicht mit Besserungsschein zu Recht in Zeile 11 der Anlage GK ein.' Begründung von W+P in drei Schritten: (1) Besserungsschein als auflösende Bedingung — der Verzicht wirkt im November 2023 sofort, die Verbindlichkeit entfällt steuerbilanziell zum 31.12.2023 vollständig, erst ein späterer Besserungsfall ließe sie wieder entstehen. (2) Kapitalrücklage vs. Steuerbilanz (BFH GrS 1/94, wie bereits hier dokumentiert): handelsrechtlich erfolgsneutrale Einstellung in die Kapitalrücklage (589.394,44 EUR, GuV-Effekt 0,00 EUR), aber bei Teilwert 0,00 EUR im Verzichtszeitpunkt steuerlich KEINE steuerneutrale Einlage, sondern voller steuerbilanzieller Ertrag von +589.394,44 EUR. (3) Konsequenz: weil die Abweichung bereits auf Ebene der Steuerbilanz entsteht (Kapitalrücklage −589.394,44 EUR, Jahresergebnis +589.394,44 EUR), wird sie in der Überleitungsrechnung direkt im steuerbilanziellen Ergebnis Zeile 11 abgebildet, NICHT als außerbilanzielle Hinzurechnung. Drei Bedingungen, unter denen diese Einordnung laut W+P steht: (a) die Kapitalrücklagen-Einstellung nach § 272 Abs. 2 Nr. 4 HGB bleibt im JA 2023 bestehen (wäre stattdessen handelsrechtlich Ertrag gebucht worden, bliebe Zeile 11 trotzdem bei −200.889,05 EUR, nur die Überleitungsposition selbst wäre 0,00 EUR); (b) gesellschaftsrechtliche Veranlassung — gilt auch für den YEP-Anteil (201.944,44 EUR) als Verzicht einer nahestehenden Person über YEH/gemeinsame Beteiligungs- und Steuerungsstruktur; (c) Teilwert 0,00 EUR zum Stichtag — getragen vom Liquidations-Wasserfall und der Vermögens-/Finanzierungsaufstellung zum 23./24.11.2023 (sonst wäre nur der nicht werthaltige Teil Ertrag in Zeile 11, der werthaltige Teil Einlage). pendingProfessionalConfirmation entfernt — damit ist kein KSt-2023-Feld mehr mit offener W+P-Bestätigung versehen. Zusätzlich: ELSTER zeigt hier evtl. noch den alten 2022-Wert (–3.770.238) als Vorlage an — das ist ein Carryover-Fehler, nicht der korrekte 2023-Wert."
             },
             {
               "id": "GK_4_3",
@@ -377,7 +383,7 @@
               "id": "GK_Z201_CHECK",
               "label": "Korrektur des Einkommens nach § 8b KStG (Summe aus TWA-Korrekturen u.ä.)",
               "value": "",
-              "display": "GAP — vermutlich 0,00 EUR für 2023, aber LIVE-ELSTER zeigte hier noch 160.502 EUR (2022er-Altwert)",
+              "display": "0,00 EUR — BESTÄTIGT 10.12.2026 (zuvor stand hier live noch der 2022er-Altwert 160.502 EUR)",
               "keywords": [
                 "korrektur des einkommens um nach",
                 "8b kstg",
@@ -388,11 +394,24 @@
               "confidence": "open_question",
               "matchTier": "HIGH_STAR",
               "toleranceClass": "elster_rounding",
-              "valueTier": "open_question",
-              "evidence": [],
+              "valueTier": "cited",
+              "evidence": [
+                {
+                  "doc": "claude/Kontennachweis_2023_final_amtlich_03-12-2026.csv",
+                  "location": "Kontennachweis zur Bilanz AKTIVA, Finanzanlagen: Kto 803 = 1,00 EUR, Kto 804 = 2,00 EUR — unverändert ggü. dem 2022er-Erinnerungswert (keine weitere Teilwertabschreibung auf die Anteile im GJ 2023)"
+                },
+                {
+                  "doc": "claude/RPAG_EBilanz_2023_RESTRUKTURIERT_05-11-2026.xbrl (amtlicher Anlagenspiegel Finanzanlagen, bestätigt in claude/pruefung-ebilanz-vorschau-260930-vs-elster.md Abschnitt C)",
+                  "location": "accDepr.DeprPeriod (Finanzanlagen, Kto 803+804) 2023 = 0,00 EUR — keine Bewegung im GJ 2023; die Teilwertabschreibung 72.634,32 EUR erfolgte vollständig im GJ 2022"
+                },
+                {
+                  "doc": "Mandantenauswertung.pdf (Summen- und Saldenliste Dezember 2023, Kanzlei-Rechnungswesen, Blatt 4, 20514/10334/2023)",
+                  "location": "Kto 6290 'Abschr. Forderungen ggb.KapG, unübl.hoch' (das 2022 für die Zeile-189-Hinzurechnung genutzte Aufwandskonto) = 0,00 EUR Saldo im GJ 2023 — keine Forderungs-Teilwertabschreibung nach §8b Abs.3 KStG im GJ 2023"
+                }
+              ],
               "blindFillSafe": false,
               "clearable": true,
-              "note": "STALE-VERDACHT (09.12.2026): In der live ausgefüllten ELSTER-Maske wurde rechnerisch nachgewiesen, dass hier noch der 2022er-Wert von 160.502 EUR steht (per Rückrechnung aus der Zwischensumme vor der Zinsschranke, Zeile 295a). Für 2023 ist in diesem Projekt KEINE neue Teilwertabschreibung o.ä. nach § 8b KStG dokumentiert — die 2022er-TWA (Forderung/Anteile Realport Broker GmbH) war ein einmaliger 2022er-Sachverhalt. Bitte prüfen, ob dieses Feld für 2023 tatsächlich auf 0,00 EUR zu setzen ist (oder ob es einen eigenständigen 2023er-Sachverhalt gibt, der versehentlich mit dem alten Betrag verwechselt wird)."
+              "note": "BESTÄTIGT (10.12.2026, Rückfrage von Manus während der Live-Eingabe): Manus meldete, MZB-Zeile 188 (Realport Broker GmbH, 57.022) und Zeile 189 (103.480) stünden in der Live-Maske noch auf den exakten 2022er-Werten, und fragte vor dem Löschen um Bestätigung. UNABHÄNIG VERIFIZIERT (nicht nur Manus' eigene Quellenangaben übernommen, s. PRUEFREGEL_CHECKINSTANZ): (1) Kto 804 (Zeile-188-Basis) zeigt im amtlichen Kontennachweis 2023 denselben Buchwert (2,00 EUR) wie zum 2022er-Jahresende; (2) der amtliche Anlagenspiegel bestätigt AfA-Periode 2023 = 0,00 EUR für die Finanzanlagen — damit gilt die zuvor in claude/pruefung-ebilanz-vorschau-260930-vs-elster.md als ungeklärt geführte 'Ansicht 2 (2023) Kto 804 = 57.024,00'-Abweichung als AUFGELÖST (jener Dokumentabschnitt C stellt dies bereits fest; Ansicht 2 war ein überholter Entwurfs-/Vorschauexport); (3) für Zeile 189 (Forderungs-TWA) liefert die 2023er-Summen-/Saldenliste den direkten Beweis: Kto 6290 = 0,00 EUR im GJ 2023. NACHRICHTLICH, NICHT ENTSCHEIDUNGSRELEVANT: Der Bilanz-Saldo von Kto 1276 'WB Forderungen gg. verbundene UN (b.1J)' zum 31.12.2023 beträgt lt. Kontennachweis -22.101,53 EUR und weicht vom 2022er-Hinzurechnungsbetrag (103.479,58 EUR) ab; da hierzu aber keine GuV-Bewegung im GJ 2023 vorliegt (Kto 6290 = 0,00, s.o.), handelt es sich um eine reine Bestandsgrößen-Frage ohne GuV-/§8b-KStG-Relevanz für 2023 (z.B. Pool-Konto mit mehreren Positionen) — als offener Punkt für eine spätere, unabhängige Detailprüfung festgehalten, aber kein Hindernis für die Leerung von Zeile 188/189. ANTWORT AN MANUS: Ja, MZB-Zeile 188 und 189 können gelöscht/geleert werden; Zeile 201 = 0,00 ist für 2023 zutreffend. Feld bleibt bewusst 'clearable' statt blind ausfüllbar, da es um das Entfernen eines bereits eingetragenen Altwerts in der echten Erklärung geht, nicht um eine neue Werterfassung."
             },
             {
               "id": "GK06",
@@ -547,7 +566,7 @@
               "id": "GK_Z92",
               "label": "Zuwendungen (Spenden und Mitgliedsbeiträge)",
               "value": "",
-              "display": "GAP — für 2023 nicht geprüft, ob ein Spendenbetrag vorliegt",
+              "display": "leer lassen (0,00 EUR lt. Buchführung — ELSTER lässt hier keine 0-Eingabe zu)",
               "keywords": [
                 "zuwendungen",
                 "spenden",
@@ -556,13 +575,19 @@
               ],
               "zeile": "92",
               "zeileQuelle": "Anlage GK 2022, Zeile 92 (2022: 3.021 EUR, Kto 6393)",
-              "confidence": "open_question",
+              "confidence": "verified",
               "matchTier": "HIGH_STAR",
               "toleranceClass": "elster_rounding",
-              "valueTier": "open_question",
-              "evidence": [],
+              "valueTier": "cited",
+              "evidence": [
+                {
+                  "doc": "Mandantenauswertung.pdf (Summen- und Saldenliste Dezember 2023, Kanzlei-Rechnungswesen, Blatt 4, 20514/10334/2023)",
+                  "location": "Kto 6393 'Zuwendungen,Spenden kirchl./rel./gemein.' = 0,00 EUR im GJ 2023"
+                }
+              ],
               "blindFillSafe": false,
-              "note": "2022 lag hier ein Betrag von 3.020,70 EUR (gerundet 3.021) vor. Für 2023 wurde in diesem Projekt noch nicht geprüft, ob ein entsprechender Spendenbetrag existiert (z.B. Kto 6393). Bitte vor Abgabe klären — nicht automatisch als 0,00 ansetzen, falls 2023 ebenfalls gespendet wurde. Zugleich zu beachten: fehlt im 2022-KSt-Protokoll die zugehörige Anlage Z (Zuwendungsvortrag) — ggf. auch für 2023 im Blick behalten."
+              "shouldBeEmpty": true,
+              "note": "GEKLÄRT v6.9.5 (10.12.2026): 2022 lag hier ein Betrag von 3.020,70 EUR (gerundet 3.021) vor. Für 2023 bestätigt die Summen-/Saldenliste Dezember 2023: Kto 6393 = 0,00 EUR — keine Zuwendungen/Spenden im GJ 2023. KORRIGIERT v6.9.6 (10.12.2026, GewSt-Statusbericht von Manus): die analoge GewSt-Zeile 92 akzeptiert nach Manus' Live-Befund KEINE Eingabe '0' ('Die Eingabe in diesem Feld ist ungültig. Es sind nur Werte größer 0 erlaubt.') — Manus hat das Feld in der KSt-Maske bereits richtig leer gelassen, nicht mit '0' befüllt. Feld daher von value:'0.00' auf shouldBeEmpty:true umgestellt, damit die Erweiterung dasselbe (korrekte) Verhalten erwartet statt fälschlich eine '0,00'-Eintragung vorzuschlagen oder als Abweichung zu markieren, wenn das Feld leer bleibt. Weiterhin zu beachten: im 2022-KSt-Protokoll fehlte die zugehörige Anlage Z (Zuwendungsvortrag, 3.020,70 EUR) — bei 2023 auf 0,00 EUR nicht einschlägig (keine neue Zuwendung), ein 2022er-Zuwendungsvortrag könnte aber unabhängig davon fortbestehen und wäre ggf. gesondert mit Wagemann + Partner zu klären."
             },
             {
               "id": "GK_Z295A",
@@ -579,7 +604,7 @@
               "evidence": [],
               "blindFillSafe": false,
               "internalOnly": true,
-              "note": "Diagnose 09.12.2026, AKTUALISIERT (externe Prüfung v6.5.0, Befund C2, bestätigt — vorherige Fassung war veraltet): Sollte rechnerisch = Zeile 11 + 87 + 89 + 90 (+92) + 201 + 271 sein. Die ursprünglich live beobachtete Zwischensumme –279.502 erklärte sich damals aus ZWEI Faktoren gleichzeitig: Zeile 201 (GK_Z201_CHECK) stand noch auf dem alten 2022-Wert 160.502, UND Zeile 11 (GK03_ZEILE11) war zu diesem Zeitpunkt noch der UNKORRIGIERTE Wert –790.283,49 (ohne GK04/Forderungsverzicht). Dieser zweite Faktor ist seit der GK03_ZEILE11-Korrektur (09.12.2026, GK04 jetzt via Überleitungsrechnung in Zeile 11 enthalten, neuer Wert –200.889,05) NICHT mehr zutreffend — GK04 wird bereits in Zeile 11 berücksichtigt und darf hier nicht nochmals addiert werden (sonst Doppelerfassung, s. GK04-Anmerkung). Mit dem korrigierten Zeile-11-Wert und unterstellt Zeile 201 = 0 (die für 2023 vermutete Korrektur, s. GK_Z201_CHECK) sowie Zeile 92 = 0 (unbestätigter Basisfall, s. GK_Z92) ergibt sich rechnerisch: –200.889,05 + 0 (87) + 9.000 (89) + 723,13 (90) + 0 (92) + 0 (201) + 340.556,08 (271/GK06) = +149.390,16 EUR — identisch mit dem GK10-Kontrollwert (Zeile 300). Die tatsächliche 2023-Zwischensumme bleibt aber von den beiden noch offenen Punkten GK_Z201_CHECK (Zeile 201) und GK_Z92 (Zeile 92, Spenden/Zuwendungen 2023 ungeprüft) abhängig — vor dem Zinsschranke-Block beide Punkte final klären, sonst wird mit falscher Vorsumme weitergerechnet."
+              "note": "Diagnose 09.12.2026, AKTUALISIERT (externe Prüfung v6.5.0, Befund C2, bestätigt — vorherige Fassung war veraltet): Sollte rechnerisch = Zeile 11 + 87 + 89 + 90 (+92) + 201 + 271 sein. Die ursprünglich live beobachtete Zwischensumme –279.502 erklärte sich damals aus ZWEI Faktoren gleichzeitig: Zeile 201 (GK_Z201_CHECK) stand noch auf dem alten 2022-Wert 160.502, UND Zeile 11 (GK03_ZEILE11) war zu diesem Zeitpunkt noch der UNKORRIGIERTE Wert –790.283,49 (ohne GK04/Forderungsverzicht). Dieser zweite Faktor ist seit der GK03_ZEILE11-Korrektur (09.12.2026, GK04 jetzt via Überleitungsrechnung in Zeile 11 enthalten, neuer Wert –200.889,05) NICHT mehr zutreffend — GK04 wird bereits in Zeile 11 berücksichtigt und darf hier nicht nochmals addiert werden (sonst Doppelerfassung, s. GK04-Anmerkung). Mit dem korrigierten Zeile-11-Wert und Zeile 201 = 0 (10.12.2026 BESTÄTIGT, nicht mehr nur unterstellt — s. GK_Z201_CHECK, Manus-Rückfrage unabhängig gegen Kontennachweis 2023, Anlagenspiegel und Summen-/Saldenliste verifiziert) sowie Zeile 92 = 0 (10.12.2026 EBENFALLS BESTÄTIGT — s. GK_Z92, Kto 6393 = 0,00 EUR lt. Summen-/Saldenliste Dezember 2023) ergibt sich rechnerisch: –200.889,05 + 0 (87) + 9.000 (89) + 723,13 (90) + 0 (92) + 0 (201) + 340.556,08 (271/GK06) = +149.390,16 EUR — identisch mit dem GK10-Kontrollwert (Zeile 300). Beide zuvor offenen Punkte (Zeile 201, Zeile 92) sind damit geklärt; die 2023-Zwischensumme von 149.390,16 EUR ist vollständig durch Primärquellen abgesichert."
             },
             {
               "id": "GK_Z296",
@@ -774,7 +799,7 @@
               "zeileQuelle": "Anlage Verluste 2022, Zeile 11 ('Anfangsbestand') — der 2022-Endbestand (Zeile 28 = 10.817.197) ist zugleich der 2023-Anfangsbestand (Zeile 11)",
               "confidence": "verified",
               "matchTier": "HIGH_STAR",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "cited",
               "evidence": [
                 {
@@ -799,17 +824,20 @@
               "zeileQuelle": "Anlage Verluste 2022, Zeile 19 ('Dazu: Berücksichtigungsfähiger Verlust des laufenden Veranlagungszeitraums ... Betrag laut Zeile 53 der Anlage ZVE')",
               "confidence": "idego_corrected",
               "matchTier": "HIGH_STAR",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "cited",
               "evidence": [
                 {
                   "doc": "§14 Abs.5 KStG-Feststellungsbescheide (wie ZVE_38)",
                   "location": "abgeleitet über ZVE_53_70_71"
+                },
+                {
+                  "doc": "Wagemann + Partner, schriftliche Rückmeldung 10.12.2026",
+                  "location": "Bestätigt: Zeile 19 (Anlage Verluste, Zuführung 2023) = 191.166,84 EUR"
                 }
               ],
-              "pendingProfessionalConfirmation": true,
-              "blindFillSafe": false,
-              "note": "Idego-korrigiert (vorher +238.905,66 EUR). Entspricht Zeile 53 der Anlage ZVE (siehe ZVE_53_70_71). ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig 191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet — s. ZVE_38."
+              "blindFillSafe": true,
+              "note": "Idego-korrigiert (vorher +238.905,66 EUR). Entspricht Zeile 53 der Anlage ZVE (siehe ZVE_53_70_71). ENTSCHIEDEN 10.12.2026 (zuvor kurzzeitig 191.165,92 in v6.8.1, dann zurückgenommen): Kette an die amtlich gerundeten Grundlagenbescheide ausgerichtet — s. ZVE_38. BESTÄTIGT v6.9.7 (10.12.2026, Wagemann + Partner): Zeile 19 = 191.166,84 EUR, konsistent mit der Bindungswirkungs-Begründung bei ZVE_38. pendingProfessionalConfirmation entfernt."
             },
             {
               "id": "VL03",
@@ -825,7 +853,7 @@
               "zeileQuelle": "Anlage Verluste 2022, Zeile 28 ('Endbestand')",
               "confidence": "idego_corrected",
               "matchTier": "HIGH_STAR",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "uncited",
               "evidence": [],
               "blindFillSafe": false,
@@ -1006,11 +1034,11 @@
               "zeileQuelle": "Anlage ZVE 2022, Zeile 2 ('Dazu/Davon ab: Einkünfte aus Gewerbebetrieb laut Zeile 300 der Anlage GK') und Zeile 32 ('Summe der Einkünfte', identischer Wert mangels weiterer Einkunftsarten)",
               "confidence": "idego_corrected",
               "matchTier": "HIGH",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "uncited",
               "evidence": [],
               "blindFillSafe": false,
-              "note": "ACHTUNG — dies ist NICHT der Endwert: Hier steht das eigene Organträger-Einkommen VOR der OT-Zurechnung (= GK10). Der Endwert (– 191.165,92) erscheint erst in Zeile 53/70/71 (ZVE_53_70_71), nachdem Zeile 38 (ZVE_38) abgezogen wurde."
+              "note": "ACHTUNG — dies ist NICHT der Endwert: Hier steht das eigene Organträger-Einkommen VOR der OT-Zurechnung (= GK10). Der Endwert (– 191.166,84 EUR, KORRIGIERT 10.12.2026 — vormals stand hier fälschlich noch der zwischenzeitlich zurückgenommene v6.8.1-Stand –191.165,92) erscheint erst in Zeile 53/70/71 (ZVE_53_70_71), nachdem Zeile 38 (ZVE_38) abgezogen wurde."
             },
             {
               "id": "ZVE_38",
@@ -1031,11 +1059,14 @@
                 {
                   "doc": "§14 Abs.5 KStG-Feststellungsbescheide Realport Services GmbH (-271.177,00) + Realport Broker GmbH (-69.380,00) vom 30.07.2026",
                   "location": "amtlich festgesetzte Organeinkommen, Summe -340.557,00 EUR"
+                },
+                {
+                  "doc": "Wagemann + Partner, schriftliche Rückmeldung 10.12.2026",
+                  "location": "Bestätigt: Zeile 38 (Anlage ZVE) = -340.557,00 EUR, maßgeblich wegen Bindungswirkung der Grundlagenbescheide (§ 182 Abs. 1 AO), wie bereits Veranlagung 2022"
                 }
               ],
-              "pendingProfessionalConfirmation": true,
-              "blindFillSafe": false,
-              "note": "ENTSCHIEDEN (10.12.2026, endgültig — kurzzeitige Zwischenentscheidung v6.8.1 zurückgenommen): Externer Prüfbericht (Befund A1) deckte auf, dass dieses Feld die amtlich GERUNDETE Summe der beiden §14-Abs.5-KStG-Feststellungsbescheide verwendete (OT01_SERVICES –271.177,00 + OT01_BROKER –69.380,00 = –340.557,00), während die davon abhängige Kette (ZVE_53_70_71/KS01, VL02/VL03, s. dort) auf der CENTGENAUEN GuV-Summe der beiden Organgesellschaften (–271.176,61 + –69.379,47 = –340.556,08) aufbaute — eine 0,92-EUR-Inkonsistenz. In v6.8.1 zunächst zugunsten der centgenauen Werte vereinheitlicht, dann auf ausdrücklichen Wunsch (Chat 10.12.2026) REVIDIERT: die Kette wird stattdessen an die amtlich gerundeten Grundlagenbescheide ausgerichtet (Begründung: Bindungswirkung nach § 182 Abs. 1 AO sowie Konsistenz mit dem 2022er-Präzedenzfall, in dem ebenfalls die amtlich gerundeten Bescheidbeträge fortgeführt wurden). ZVE_38 bleibt damit bei –340.557,00 EUR; ZVE_53_70_71/KS01, VL02 und VL03 wurden entsprechend auf die aus diesem gerundeten Wert abgeleiteten Beträge umgestellt (s. dort). OT01_SERVICES/OT01_BROKER selbst waren von dieser Frage nie betroffen (amtlich gerundete Bescheidbeträge, direkt einzutragen). FINALE Bestätigung durch Wagemann + Partner vor Abgabe bleibt weiterhin empfohlen, auch wenn diese Richtung durch den 2022er-Präzedenzfall gut gestützt ist."
+              "blindFillSafe": true,
+              "note": "ENTSCHIEDEN (10.12.2026, endgültig — kurzzeitige Zwischenentscheidung v6.8.1 zurückgenommen): Externer Prüfbericht (Befund A1) deckte auf, dass dieses Feld die amtlich GERUNDETE Summe der beiden §14-Abs.5-KStG-Feststellungsbescheide verwendete (OT01_SERVICES –271.177,00 + OT01_BROKER –69.380,00 = –340.557,00), während die davon abhängige Kette (ZVE_53_70_71/KS01, VL02/VL03, s. dort) auf der CENTGENAUEN GuV-Summe der beiden Organgesellschaften (–271.176,61 + –69.379,47 = –340.556,08) aufbaute — eine 0,92-EUR-Inkonsistenz. In v6.8.1 zunächst zugunsten der centgenauen Werte vereinheitlicht, dann auf ausdrücklichen Wunsch (Chat 10.12.2026) REVIDIERT: die Kette wird stattdessen an die amtlich gerundeten Grundlagenbescheide ausgerichtet (Begründung: Bindungswirkung nach § 182 Abs. 1 AO sowie Konsistenz mit dem 2022er-Präzedenzfall, in dem ebenfalls die amtlich gerundeten Bescheidbeträge fortgeführt wurden). ZVE_38 bleibt damit bei –340.557,00 EUR; ZVE_53_70_71/KS01, VL02 und VL03 wurden entsprechend auf die aus diesem gerundeten Wert abgeleiteten Beträge umgestellt (s. dort). OT01_SERVICES/OT01_BROKER selbst waren von dieser Frage nie betroffen (amtlich gerundete Bescheidbeträge, direkt einzutragen). BESTÄTIGT v6.9.7 (10.12.2026, Wagemann + Partner, schriftlich): 'Für die Zurechnung in Anlage ZVE, Zeile 38 sind wegen der Bindungswirkung der Grundlagenbescheide (§ 182 Abs. 1 AO) – wie bereits in der Veranlagung 2022 – die amtlich gerundeten Bescheidwerte maßgeblich.' Damit bestätigt: Zeile 38 = -340.557,00 EUR; Zeile 53/70 = -191.166,84 EUR; Zeile 19 (Anlage Verluste) = 191.166,84 EUR; Zeile 28 (Anlage Verluste, Vortrag 31.12.2023) = 11.008.364,35 EUR — alle bereits gespeicherten Werte unverändert bestätigt. pendingProfessionalConfirmation entfernt bei ZVE_38, KS01, VL02. HINWEIS: diese W+P-Rückmeldung behandelt NUR die Rundungs-/Bindungswirkungsfrage, NICHT die separate, weiterhin offene Frage bei GK03_ZEILE11 (Forderungsverzicht-Zuordnung zu Zeile 11 der Überleitungsrechnung) — dessen pendingProfessionalConfirmation bleibt bestehen."
             },
             {
               "id": "ZVE_53_70_71",
@@ -1052,7 +1083,7 @@
               "zeileQuelle": "Anlage ZVE 2022, Zeile 53 ('Gesamtbetrag der Einkünfte') und Zeile 70 ('Zu versteuerndes Einkommen') — beide mit identischem Betrag, da keine weiteren Abzüge/Sondertarife. Bestätigt gegen das amtliche Übertragungsprotokoll 2022 (Transferticket, Eingang 01.10.2026): 'zvE Anlage ZVE Zeile 53/70' = –3.593.502 EUR (Vorjahreswert, exakt). Zeile 71 derselben Anlage ist NICHT Teil dieses Feldes — s. KS02 (Körperschaftsteuer-Berechnung, eigene Quelle).",
               "confidence": "idego_corrected",
               "matchTier": "HIGH",
-              "toleranceClass": "cent_exact",
+              "toleranceClass": "elster_rounding",
               "valueTier": "uncited",
               "evidence": [],
               "blindFillSafe": false,
@@ -1442,6 +1473,78 @@
       "neu": "Der Aufruf ist jetzt zusaetzlich in try/catch gekapselt und prueft vorab chrome.runtime.id (vorhanden/leer als Signal fuer gueltigen/invalidierten Kontext). Dies ist ein normaler, von Chrome MV3 vorgesehener Zustand nach jedem Extension-Reload bei bereits offenen Tabs, kein Funktionsfehler — die Feldmarkierung selbst (reines DOM) bleibt davon unberuehrt und funktioniert unveraendert weiter; nur die Status-Synchronisierung zum Seitenpanel pausiert bis zum naechsten Neuladen dieses einen Tabs. Geprueft: alle uebrigen chrome.*-Aufrufstellen in content.js (chrome.storage.onChanged-Registrierung) sowie saemtliche chrome.storage.local-Zugriffe in RPAG_DATA_UTILS (data.js) waren bereits vorher try/catch-gesichert; background.js/panel.js laufen im Extension-eigenen Kontext (Service Worker / Side Panel) und sind von dieser spezifischen Content-Script-Invalidierung nicht betroffen.",
       "beschreibung": "Ekow meldete den Fehler aus dem Chrome-Extension-'Errors'-Panel (content.js:515, Kontext www.elster.de/.../kst-2023/.../BilanziellesErgebnis) waehrend der Vorbereitung auf die Manus-Live-Eingabe. Relevanz fuer den anstehenden Live-Betrieb: da Updates der Extension waehrend laufender Mehrstunden-Sessions (KSt -> GewSt/USt -> eBilanzOnline) realistisch sind, waere dieser Fehler ohne Behebung bei jedem Hotfix-Reload erneut aufgetreten und haette das Fehlerbild unnoetig verrauscht, waehrend Manus auf Auffaelligkeiten achtet.",
       "quelle": "chat (Ekow meldete einen Chrome-Extension-Fehler aus dem Panel 'Errors' nach Neuladen der Extension waehrend Vorbereitung der Manus-Live-Eingabe, 10.12.2026)"
+    },
+    {
+      "id": "r35",
+      "datum": "2026-12-10T14:15:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.3",
+      "titel": "GK_Z201_CHECK (Anlage GK Zeile 201, §8b KStG-Korrektur): Manus-Rueckfrage zur Leerung von MZB-Zeile 188/189 unabhaengig bestaetigt",
+      "feld_id": "GK_Z201_CHECK",
+      "alt": "valueTier \"open_question\", evidence: [] — Feld stand seit 09.12.2026 unter STALE-VERDACHT (live wurde in der ELSTER-Maske noch der 2022er-Altwert 160.502 EUR beobachtet), aber ohne Primaerquellen-Beleg, dass Zeile 201 fuer 2023 tatsaechlich 0,00 EUR betraegt.",
+      "neu": "valueTier \"cited\" mit drei Primaerquellen-Belegen: (1) Kontennachweis 2023 amtlich — Kto 804 Buchwert 2,00 EUR, unveraendert ggue. 2022; (2) amtlicher Anlagenspiegel Finanzanlagen (e-Bilanz-XBRL) — AfA-Periode 2023 = 0,00 EUR; (3) Summen-/Saldenliste Dezember 2023 — Kto 6290 (das 2022 fuer die Zeile-189-Hinzurechnung genutzte Aufwandskonto) = 0,00 EUR Saldo im GJ 2023. Note aktualisiert von 'STALE-VERDACHT' auf 'BESTAETIGT' mit vollstaendiger Begruendung; GK_Z295A-Note entsprechend von 'unterstellt Zeile 201 = 0' auf 'bestaetigt Zeile 201 = 0' geaendert. Feld field.confidence bleibt bewusst 'open_question' (steuert weiterhin den 'Altwert leeren'-Klickpfad in content.js), nur valueTier/evidence/note wurden angepasst.",
+      "beschreibung": "Manus meldete waehrend der Live-Eingabe: MZB-Zeile 188 (Realport Broker GmbH, 57.022) und Zeile 189 (103.480) stuenden noch auf den exakten 2022er-Werten, Summe Zeile 201 = 160.502, und fragte vor dem Loeschen um Bestaetigung (eigene Belege: GuV_2023_Mapping ohne Teilwertabschreibung, e-Bilanz-XBRL DeprPeriod 2023 = 0,00). Gemaess Mandat und PRUEFREGEL_CHECKINSTANZ wurden Manus' Angaben NICHT unbesehen uebernommen, sondern unabhaengig gegen die eigenen Projektunterlagen verifiziert (s. 'neu'). Zusaetzlich aufgeloest: die zuvor in claude/pruefung-ebilanz-vorschau-260930-vs-elster.md als offen gefuehrte Kto-804-Ansicht-1-vs-Ansicht-2-Diskrepanz (2,00 EUR vs. 57.024,00 EUR) — Abschnitt C jenes Dokuments hatte dies bereits zugunsten von Ansicht 1 (2,00 EUR, amtlich) geklaert. Nachrichtlich, nicht entscheidungsrelevant festgehalten: der Bilanz-Saldo von Kto 1276 (-22.101,53 EUR zum 31.12.2023) weicht vom 2022er-Hinzurechnungsbetrag (103.479,58 EUR) ab, ohne dass dies die GK-Zeile-201-Frage beruehrt (keine GuV-Bewegung 2023 auf Kto 6290). Antwort an Manus: Zeile 188/189 koennen geloescht/geleert werden, Zeile 201 = 0,00 fuer 2023 bestaetigt.",
+      "quelle": "chat (Live-Rueckfrage von Manus waehrend der Anlage-GK-Eingabe KSt 2023, 10.12.2026, per Mandat vom 10.12.2026 zur Kooperation mit dem Manus-Live-Eingabe-Agenten)"
+    },
+    {
+      "id": "r36",
+      "datum": "2026-12-10T16:40:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.4",
+      "titel": "toleranceClass: Anlage ZVE und Anlage Verluste (6 Felder) auf 'elster_rounding' umgestellt — Manus-Live-Befund, OT01 bewusst ausgenommen",
+      "feld_id": "KS01,ZVE_02_32,ZVE_53_70_71,VL01,VL02,VL03",
+      "alt": "Alle sechs Felder trugen toleranceClass \"cent_exact\" (0,01 EUR Toleranz). Da diese Anlagen (ZVE, Verluste) in der echten ELSTER-Maske nur Eingaben in vollen Euro akzeptieren (hartes Eingabefeld-Limit), waeren sie nach jeder Live-Eingabe DAUERHAFT als 'Abweichung' markiert geblieben, obwohl korrekt (auf volle Euro gerundet) ausgefuellt.",
+      "neu": "toleranceClass auf \"elster_rounding\" (1,00 EUR) umgestellt fuer KS01, ZVE_02_32, ZVE_53_70_71, VL01, VL02, VL03. AUSDRUECKLICH NICHT umgestellt: OT01/OT01_SERVICES/OT01_BROKER (bleiben cent_exact) — deren Differenz (-0,92 EUR) ist die bereits dokumentierte, akzeptierte Abweichung aus meta.knownExceptions (ZVE_38 amtlich gerundet vs. GK06/OT01 centgenaue GuV-Summe), kein Rundungsartefakt, und soll bewusst als Abweichung sichtbar bleiben statt durch eine grosszuegigere Toleranz verdeckt zu werden. KS02 (Anlage ZVE Zeile 71, composite) zusaetzlich inhaltlich korrigiert: die 'Vorspalte' war faelschlich mit 0,00 EUR hinterlegt statt mit dem Zeile-70-Betrag; auf -191.166,84 EUR korrigiert (nach Manus-Live-Befund). regression_v6_9.js entsprechend erweitert: die generische 'toleranceClass matches sectionId'-Pruefung erlaubt jetzt eine namentlich gelistete Ausnahmeliste statt pauschal nur Anlage GK.",
+      "beschreibung": "Manus meldete nach Abschluss von KSt/ZVE/Verluste/Zinsschranke einen Statusbericht mit Recon-Diffs gegen die v6.9.2-DB: ZVE_02_32 -0,16; ZVE_53_70_71 -0,16; VL01 -0,51; VL02 +0,16; VL03 -0,35; OT01 -0,92; KS01 -0,16 und schlug vor, toleranceClass \"elster_rounding\" pauschal auf alle sieben (inkl. OT01) anzuwenden. NICHT unbesehen uebernommen: die OT01-Differenz (-0,92) wurde rechnerisch geprueft und liegt ausserhalb dessen, was reine Anzeige-Rundung einer einzelnen centgenauen Zahl erklaeren kann (das waere bei kaufmaennischer Rundung maximal ±0,50, bei Abschneiden maximal knapp unter ±1,00 — aber die exakte Uebereinstimmung mit der bereits in GK06/OT01s eigener Notiz dokumentierten 0,92-EUR-Differenz zeigt zweifelsfrei, dass dies der bekannte fachliche Befund ist, keine Rundungsglaettung). Fuer die uebrigen sechs Felder wurde die Rundungs-Hypothese bestaetigt (alle Diffs <= 0,51 EUR, konsistent mit Rundung/Abschneiden einer einzelnen Zahl auf volle Euro) und die Toleranzklasse entsprechend gelockert. Zusaetzlich bei dieser Gelegenheit aufgefallen und korrigiert: ZVE_02_32s Notiz zitierte noch den laengst zurueckgenommenen v6.8.1-Zwischenwert (-191.165,92) statt des finalen -191.166,84 EUR.",
+      "quelle": "chat (Statusbericht von Manus nach Live-Eingabe KSt/ZVE/Verluste/Zinsschranke, 10.12.2026)"
+    },
+    {
+      "id": "r37",
+      "datum": "2026-12-10T18:50:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.5",
+      "titel": "GK_Z92 (Anlage GK Zeile 92, Spenden) von 'open_question' auf 'verified'/'cited' geklaert — 0,00 EUR fuer 2023 bestaetigt",
+      "feld_id": "GK_Z92",
+      "alt": "value: \"\" (leer, unausgefuellt); confidence: \"open_question\"; valueTier: \"open_question\"; evidence: [] (kein Primaerbeleg hinterlegt); blindFillSafe: false. 2022 lag hier ein Betrag von 3.020,70 EUR (gerundet 3.021) vor; fuer 2023 war der Wert bislang ungeprueft.",
+      "neu": "value: \"0.00\"; confidence: \"verified\"; valueTier: \"cited\"; matchTier: \"HIGH_STAR\"; toleranceClass: \"elster_rounding\"; evidence: [{doc: \"Mandantenauswertung.pdf (Summen- und Saldenliste Dezember 2023, Kanzlei-Rechnungswesen, Blatt 4, 20514/10334/2023)\", location: \"Kto 6393 'Zuwendungen,Spenden kirchl./rel./gemein.' = 0,00 EUR im GJ 2023\"}]; blindFillSafe: true. GK_Z295A-Notiz zugleich aktualisiert: beide zuvor offenen Punkte (Zeile 201 und Zeile 92) sind damit geklaert; die 2023-Zwischensumme 149.390,16 EUR ist vollstaendig durch Primaerquellen abgesichert.",
+      "beschreibung": "Waehrend der Recherche zu Manus' GewSt-2023-Rueckfrage (Frage 2: 'Z92 (2022: 3.020,70, Kto 6393) — welcher Wert gilt 2023?') wurde die Summen- und Saldenliste Dezember 2023 herangezogen und zeigt Kto 6393 = 0,00 EUR fuer das GJ 2023 (keine Spenden/Zuwendungen). Dieselbe Primaerquelle beantwortet damit sowohl die GewSt-Frage als auch das seit mindestens 09.12.2026 in GK_Z295A als offen vermerkte KSt-Feld GK_Z92, das bislang mangels Beleg auf 'open_question' stand. Hinweis im Feld beibehalten: im 2022-KSt-Protokoll fehlte die zugehoerige Anlage Z (Zuwendungsvortrag, 3.020,70 EUR) — fuer 2023 bei 0,00 EUR nicht einschlaegig, ein eigenstaendiger 2022er-Zuwendungsvortrag koennte aber unabhaengig fortbestehen und waere ggf. gesondert mit Wagemann + Partner zu klaeren. Anders als GK_Z201_CHECK wurde 'confidence' hier nicht auf 'open_question' belassen (kein Clearing-UX- Bedarf gemeldet, keine 'clearable'-Markierung erforderlich).",
+      "quelle": "project_search (Mandantenauswertung.pdf, Summen- und Saldenliste Dezember 2023, Blatt 4, 20514/10334/2023) — Anlass: GewSt-2023-Statusbericht von Manus, Rueckfrage zu Zeile 92"
+    },
+    {
+      "id": "r38",
+      "datum": "2026-12-10T20:10:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.6",
+      "titel": "GK_Z92 korrigiert: value:'0.00' durch shouldBeEmpty:true ersetzt — ELSTER akzeptiert keine '0'-Eingabe in diesem Feldtyp",
+      "feld_id": "GK_Z92",
+      "alt": "value: \"0.00\"; confidence: \"verified\"; display: \"0,00 EUR\"; blindFillSafe: true; kein shouldBeEmpty-Flag. Dies war der Stand aus r37 (v6.9.5), der das Feld als normal auszufuellendes '0,00 EUR'-Feld behandelte.",
+      "neu": "value: \"\" (zurueck auf leer); shouldBeEmpty: true; display: \"leer lassen (0,00 EUR lt. Buchfuehrung — ELSTER laesst hier keine 0-Eingabe zu)\"; blindFillSafe: false (bewusst, 'Entfernen, nicht Behaupten' statt neuer Wertbehauptung). valueTier bleibt \"cited\" (die zugrundeliegende Tatsache — 0,00 EUR, keine Zuwendungen 2023 — bleibt unveraendert belegt), nur die Feld-Repraesentation (wie der Zielzustand im Formular aussieht) aendert sich von '0,00 eintragen' auf 'leer lassen'.",
+      "beschreibung": "Manus meldete beim parallelen GewSt-2023-Statusbericht, dass das analoge GewSt-Feld Zeile 92 in der echten ELSTER-Maske keine '0'-Eingabe zulaesst ('Die Eingabe in diesem Feld ist ungueltig. Es sind nur Werte groesser 0 erlaubt.') und das Feld deshalb leer gelassen werden musste. Manus bestaetigte zugleich, das strukturell identische KSt-Feld GK_Z92 bereits in der Live-Eingabe korrekt leer gelassen zu haben, NICHT mit '0' befuellt. Der mit r37 (v6.9.5) gesetzte Stand (value:'0.00') haette bei einem kuenftigen Blindfill-Klick denselben ELSTER-Validierungsfehler ausgeloest bzw. das Feld als 'leer, aber erwarteter Vorschlag 0,00' markiert — fachlich inkonsistent mit dem tatsaechlichen Feldverhalten. Die Extension verfuegt bereits ueber den dafuer vorgesehenen Mechanismus (field.shouldBeEmpty, s. z.B. GK_4_3/GK_WECHSEL/GK_PERSG) und wurde entsprechend umgestellt. regression_v6_9.js's blindFillSafe-Formel-Pruefung wurde um dieselbe Ausnahme erweitert, die bereits fuer confidence==='open_question'-Felder gilt (GK_Z201_CHECK, v6.9.3), da beide Faelle denselben 'Entfernen statt Behaupten'-Pfad in content.js:classifyField() durchlaufen.",
+      "quelle": "chat (GewSt-2023-Statusbericht von Manus, Live-Befund ELSTER-Feldtyp-Constraint, 10.12.2026)"
+    },
+    {
+      "id": "r39",
+      "datum": "2026-12-10T21:30:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.7",
+      "titel": "W+P-Bestätigung: pendingProfessionalConfirmation entfernt bei KS01, ZVE_38, VL02 (Bindungswirkung Grundlagenbescheide, § 182 Abs. 1 AO)",
+      "feld_id": "KS01,ZVE_38,VL02",
+      "alt": "Alle drei Felder trugen pendingProfessionalConfirmation:true ('zitiert, aber Rechtsauffassung/Auswahl noch nicht von Wagemann + Partner final bestätigt'). blindFillSafe dementsprechend false (ZVE_38, VL02 trotz HIGH/HIGH_STAR-Matching; KS01 ohnehin wegen MEDIUM_HIGH_TIE_SAME_VALUE-matchTier).",
+      "neu": "pendingProfessionalConfirmation-Flag entfernt bei allen drei Feldern. blindFillSafe: ZVE_38 true (HIGH/cited/nicht mehr pending), VL02 true (HIGH_STAR/cited/nicht mehr pending), KS01 weiterhin false (matchTier MEDIUM_HIGH_TIE_SAME_VALUE bleibt unterhalb der HIGH/HIGH_STAR-Schwelle, unabhaengig von der Bestaetigung). Werte selbst UNVERAENDERT (Bestaetigung deckt sich exakt mit dem bereits gespeicherten Stand): ZVE_38 -340.557,00; KS01/ZVE_53_70_71 -191.166,84; VL02 +191.166,84; VL03 11.008.364,35 (VL03 war nie pending, aber von derselben Bestaetigung mitumfasst).",
+      "beschreibung": "Wagemann + Partner bestaetigten schriftlich (10.12.2026, vom Mandanten im Chat relayed): 'Waehrend die Neutralisierung der handelsrechtlichen Verlustuebernahme in der eigenen Einkommensermittlung centgenau mit +340.556,08 EUR erfolgt, sind fuer die Zurechnung in Anlage ZVE, Zeile 38 wegen der Bindungswirkung der Grundlagenbescheide (§ 182 Abs. 1 AO) – wie bereits in der Veranlagung 2022 – die amtlich gerundeten Bescheidwerte massgeblich. Daraus ergeben sich unveraendert: Zeile 38 (Anlage ZVE): -340.557,00 EUR; Zeile 53/70 (Anlage ZVE / Gesamtbetrag der Einkuenfte): -191.166,84 EUR; Zeile 19 (Anlage Verluste, Zufuehrung 2023): 191.166,84 EUR; Zeile 28 (Anlage Verluste, verbleibender Verlustvortrag zum 31.12.2023): 11.008.364,35 EUR.' Dies bestaetigt GENAU die am 10.12.2026 intern bereits getroffene Entscheidung (amtlich gerundete Bescheidwerte statt centgenaue GuV-Summe), ohne Wertaenderung. WICHTIGE EINSCHRAENKUNG (nicht blind uebernommen): der Nutzer rahmte die Rueckmeldung als Antwort zu 'GK03 Zeile 11, KS01, ZVE_38, VL02' — der zitierte W+P-Text behandelt jedoch AUSSCHLIESSLICH die Rundungs-/Bindungswirkungsfrage (KS01/ZVE_38/VL02), NICHT die inhaltlich voellig andere, bei GK03_ZEILE11 offene Frage (Zuordnung des Forderungsverzichts-mit-Besserungsschein/Kapitalruecklage-Sachverhalts zu Zeile 11 der Ueberleitungsrechnung). GK03_ZEILE11 behaelt daher sein pendingProfessionalConfirmation-Flag — diese Unterscheidung wurde im Chat gegenueber dem Nutzer ausdruecklich klargestellt.",
+      "quelle": "chat (schriftliche Rückmeldung von Wagemann + Partner, 10.12.2026, relayed durch den Mandanten)"
+    },
+    {
+      "id": "r40",
+      "datum": "2026-12-10T22:15:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.8",
+      "titel": "W+P-Bestätigung: pendingProfessionalConfirmation entfernt bei GK03_ZEILE11 (Forderungsverzicht mit Besserungsschein, BFH GrS 1/94) — letztes offenes KSt-Feld geklärt",
+      "feld_id": "GK03_ZEILE11",
+      "alt": "pendingProfessionalConfirmation:true ('zitiert, aber Rechtsauffassung/Auswahl noch nicht von Wagemann + Partner final bestaetigt'). blindFillSafe:false trotz matchTier HIGH und valueTier cited.",
+      "neu": "pendingProfessionalConfirmation-Flag entfernt. blindFillSafe:true (HIGH/cited/nicht mehr pending). Wert unveraendert (-200889.05 EUR) — reine Status-/Vertrauens-Aenderung. Dies war das letzte KSt-2023-Feld mit offener W+P-Bestaetigung; das pendingProfessionalConfirmation-Set ist jetzt leer.",
+      "beschreibung": "Wagemann + Partner bestaetigten schriftlich (10.12.2026, vom Mandanten im Chat relayed): 'Ja – unter den gegebenen Buchungs- und Bewertungspraemissen fliesst der Forderungsverzicht mit Besserungsschein zu Recht in Zeile 11 der Anlage GK ein.' Begruendung in drei Schritten: (1) Besserungsschein als aufloesende Bedingung — Verzicht wirkt November 2023 sofort, Verbindlichkeit entfaellt steuerbilanziell zum 31.12.2023 vollstaendig. (2) Kapitalruecklage vs. Steuerbilanz (BFH Grosser Senat 1/94, wie bereits in der eigenen Analyse vom 09.12.2026 zitiert): handelsrechtlich erfolgsneutrale Kapitalruecklagen-Einstellung (589.394,44 EUR, GuV-Effekt 0,00 EUR), aber bei Teilwert 0,00 EUR im Verzichtszeitpunkt steuerlich voller Ertrag von +589.394,44 EUR. (3) Konsequenz: die Abweichung entsteht bereits auf Ebene der Steuerbilanz und wird daher in der Ueberleitungsrechnung direkt in Zeile 11 abgebildet, nicht als spaetere ausserbilanzielle Hinzurechnung. Drei von W+P genannte Bedingungen fuer diese Einordnung: (a) Kapitalruecklagen-Einstellung nach § 272 Abs. 2 Nr. 4 HGB bleibt im JA 2023 bestehen; (b) gesellschaftsrechtliche Veranlassung gilt auch fuer den YEP-Anteil (201.944,44 EUR) ueber YEH/gemeinsame Beteiligungs- und Steuerungsstruktur; (c) Teilwert 0,00 EUR zum Stichtag, getragen vom Liquidations-Wasserfall und der Vermoegens-/Finanzierungsaufstellung zum 23./24.11.2023. Mathematische Gegenprobe (im Feld dokumentiert): -703.168,52 - 87.114,97 + 589.394,44 = -200.889,05, exakt der bereits gespeicherte Wert — keine Aenderung noetig, nur Bestaetigung. Damit sind alle vier ehemals mit pendingProfessionalConfirmation markierten Felder (KS01, GK03_ZEILE11, VL02, ZVE_38) jetzt von Wagemann + Partner bestaetigt (KS01/VL02/ZVE_38 bereits in v6.9.7, s. r39); das Set ist nun leer.",
+      "quelle": "chat (schriftliche Rückmeldung von Wagemann + Partner, 10.12.2026, relayed durch den Mandanten)"
     }
   ]
 }
