@@ -7,7 +7,7 @@
     "2023": {
       "meta": {
         "stand": "09.12.2026",
-        "generatedAt": "2026-12-10T09:00:00+01:00",
+        "generatedAt": "2026-12-10T11:30:00+01:00",
         "mandant": "REALPORT AG i.L., StNr. 30/114/75311",
         "wirtschaftsjahr": "01.01.2023 – 31.12.2023",
         "warnung": "Zwei Positionen sind fachlich noch OFFEN (Rückfrage an Wagemann + Partner, s. GK01-ANM / GW-ANM): ob der Idego-Vermögensvorteil (EUR 47.739,74) steuerpflichtiger Ertrag oder verdeckte Einlage ist, und ob § 3a EStG (Sanierungserträge) zwingend anzuwenden ist (GK05). Die unten hinterlegten Werte gehen jeweils vom dokumentierten Basisfall aus. KLARSTELLUNG (09.12.2026, nach externer Prüfung): diese zwei offenen Punkte sind NICHT identisch mit der separaten, bereits entschiedenen Forderungsverzicht-/Einlagekonto-Frage bei EK02/EK03 (589.394,44 EUR, s. dortige Anmerkung 'GELÖST') — EK02/EK03 betreffen einen anderen Sachverhalt und bleiben durch diese Warnung unberührt.",
@@ -1430,6 +1430,18 @@
       "neu": "Alle 89 eBilanz-Felder tragen jetzt korrekt alle fuenf neuen Schema-Eigenschaften (verifiziert per Vollaudit gegen value_tiers.js und match_tiers.json, 131/131 Felder ueber beide Datensaetze). GV_HINWEIS_ENTFERNTE_FELDER korrigiert auf valueTier:'not_applicable' (rein informatives Hinweisfeld ohne eigenen Formularwert, kein Beleg noetig). valueTier-Verteilung jetzt exakt wie in value_tiers.js vorgegeben: cited=33, uncited=85, open_question=8, not_applicable=5 (131 insgesamt). inject_tiers.js selbst bleibt als historisches Artefakt mit dem bekannten Blind-Fleck stehen (Doku in diesem Revisionseintrag); der Korrekturlauf fix_missing_tiers.js verankert stattdessen an einem auf das jeweils eigene Objektliteral begrenzten Fenster (bis zum naechsten eigenen schliessenden '},'), sodass kein Ueberspringen in ein fremdes Feld mehr moeglich ist.",
       "beschreibung": "Direkte Umsetzung des Nutzerauftrags 'please run a thorough regression test'. Neu erstelltes regression_v6_9.js prueft in einem Lauf: Syntax aller .js-Dateien, Feldzahlen (42/89), Schema-Vollstaendigkeit und -Korrektheit pro Feld (inkl. blindFillSafe-Neuberechnung gegen matchTier/valueTier/pendingProfessionalConfirmation), die exakte pendingProfessionalConfirmation-Menge {KS01,GK03_ZEILE11,VL02,ZVE_38}, meta.reconciliationChain/knownExceptions, Selbsttest/Kollisions-/Toleranz-/Zahlparsing-Logik aus content.js, die gesamte Rechenkette GK10->ZVE_38->KS01->VL02->VL03 sowie die GK06/OT01-0,92-EUR-Ausnahme, und den Inhalt des bereits ausgelieferten ZIP-Pakets. Von urspruenglich 1253 Pruefungen schlugen zunaechst mehrere hundert fehl (alle auf die 50 betroffenen Felder zurueckzufuehren) plus zwei Einzelbefunde (s. 'alt'); nach Korrektur: 1253/1253 bestanden, keine verbleibenden Abweichungen.",
       "quelle": "chat (Nutzerauftrag 10.12.2026: \"please run a thorough regression test\" — Vollaudit des v6.9-Schema-Redesigns)"
+    },
+    {
+      "id": "r34",
+      "datum": "2026-12-10T11:30:00+01:00",
+      "jahr": "2023",
+      "version_extension": "v6.9.2",
+      "titel": "content.js: 'Uncaught Error: Extension context invalidated' bei chrome.runtime.sendMessage() behoben",
+      "feld_id": null,
+      "alt": "scan() rief chrome.runtime.sendMessage() nur mit .catch(() => {}) ab. Wird die Extension ueber chrome://extensions neu geladen/aktualisiert, waehrend ein ELSTER-Tab mit bereits injiziertem Content-Script offen bleibt, wirft chrome.runtime.sendMessage() in diesem verwaisten Kontext SYNCHRON einen 'Extension context invalidated'-Fehler — NICHT als Promise-Rejection, weshalb .catch() ihn nicht abfaengt. Da scan() ueber den MutationObserver bei praktisch jeder DOM-Aenderung der ELSTER-SPA erneut laeuft, wurde dieser unbehandelte Fehler fortlaufend bei jeder Seitennavigation erneut geworfen (sichtbar im Chrome-Extension-Fehlerpanel), bis der Tab neu geladen wurde.",
+      "neu": "Der Aufruf ist jetzt zusaetzlich in try/catch gekapselt und prueft vorab chrome.runtime.id (vorhanden/leer als Signal fuer gueltigen/invalidierten Kontext). Dies ist ein normaler, von Chrome MV3 vorgesehener Zustand nach jedem Extension-Reload bei bereits offenen Tabs, kein Funktionsfehler — die Feldmarkierung selbst (reines DOM) bleibt davon unberuehrt und funktioniert unveraendert weiter; nur die Status-Synchronisierung zum Seitenpanel pausiert bis zum naechsten Neuladen dieses einen Tabs. Geprueft: alle uebrigen chrome.*-Aufrufstellen in content.js (chrome.storage.onChanged-Registrierung) sowie saemtliche chrome.storage.local-Zugriffe in RPAG_DATA_UTILS (data.js) waren bereits vorher try/catch-gesichert; background.js/panel.js laufen im Extension-eigenen Kontext (Service Worker / Side Panel) und sind von dieser spezifischen Content-Script-Invalidierung nicht betroffen.",
+      "beschreibung": "Ekow meldete den Fehler aus dem Chrome-Extension-'Errors'-Panel (content.js:515, Kontext www.elster.de/.../kst-2023/.../BilanziellesErgebnis) waehrend der Vorbereitung auf die Manus-Live-Eingabe. Relevanz fuer den anstehenden Live-Betrieb: da Updates der Extension waehrend laufender Mehrstunden-Sessions (KSt -> GewSt/USt -> eBilanzOnline) realistisch sind, waere dieser Fehler ohne Behebung bei jedem Hotfix-Reload erneut aufgetreten und haette das Fehlerbild unnoetig verrauscht, waehrend Manus auf Auffaelligkeiten achtet.",
+      "quelle": "chat (Ekow meldete einen Chrome-Extension-Fehler aus dem Panel 'Errors' nach Neuladen der Extension waehrend Vorbereitung der Manus-Live-Eingabe, 10.12.2026)"
     }
   ]
 }
